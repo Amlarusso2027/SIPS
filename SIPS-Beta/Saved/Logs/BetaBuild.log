@@ -3150,3 +3150,247 @@ Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
 [2026.12.02-19.33.53:441][782]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
 [2026.12.02-19.33.53:446][782]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
 [2026.12.02-19.33.53:551][783]LogPlayLevel: Display: Destroying online subsystem :Context_32
+[2026.12.02-19.36.53:501][100]LogAssetEditorSubsystem: Opening Asset editor for AnimSequence /Game/NPCs/BobyArt/SK_BM_Boby_Anim.SK_BM_Boby_Anim
+[2026.12.02-19.36.53:501][100]LogModuleManager: InternalLoadLibrary: 'AnimationEditor' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-AnimationEditor.dll')
+[2026.12.02-19.36.53:510][100]LogModuleManager: InternalLoadLibrary: 'SkeletonEditor' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SkeletonEditor.dll')
+[2026.12.02-19.36.53:514][100]LogStreaming: Display: FlushAsyncLoading(631): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-19.36.53:698][100]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.12.02-19.36.53:698][100]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.02-19.36.53:698][100]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-19.36.53:698][100]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-19.36.53:698][100]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-19.36.53:698][100]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-19.36.53:698][100]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-19.36.53:699][100]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-19.36.53:699][100]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-19.36.53:699][100]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-19.36.53:699][100]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-19.36.53:699][100]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-19.36.53:699][100]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-19.36.53:699][100]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.02-19.36.53:712][100]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.36.53:713][100]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.36.53:715][100]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.36.53:716][100]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.36.53:719][100]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.36.53:720][100]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.36.53:726][100]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.02-19.36.53:726][100]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.02-19.36.53:726][100]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.02-19.36.53:729][100]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.02-19.36.53:741][100]LogAudioMixerWasapi: Error: OpenAudioStream failed IAudioClient::Initialize AUDCLNT_E_UNSUPPORTED_FORMAT
+[2026.12.02-19.36.53:741][100]LogAudioMixer: Warning: FAudioMixerWasapi::OpenAudioStream: Audio device 'Headphones (AirPods Pro)' was found but InitializeHardware() failed. Falling back to null device (no audio output). Check if another application has exclusive access to this device.
+[2026.12.02-19.36.53:741][100]LogAudioMixerWasapi: Warning: FAudioMixerWasapiRenderStream::TeardownHardware failed...not initialized. 
+[2026.12.02-19.36.53:741][100]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.02-19.36.53:741][100]LogAudioMixer: Display: Using Audio Hardware Device Headphones (AirPods Pro)
+[2026.12.02-19.36.53:741][100]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-19.36.53:741][100]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-19.36.53:741][100]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-19.36.53:742][100]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.12.02-19.36.53:746][100]LogAudioMixer: Display: StartRunningNullDevice() called, InstanceID=6
+[2026.12.02-19.36.53:746][100]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.12.02-19.36.53:746][100]LogAudioMixer: Display: FMixerNullCallback: Simulating a h/w device callback at [21ms], ThreadID=38628
+[2026.12.02-19.36.53:746][100]LogInit: FAudioDevice initialized with ID 6.
+[2026.12.02-19.36.53:746][100]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=6
+[2026.12.02-19.36.53:746][100]LogAudio: Display: Audio Device (ID: 6) registered with world 'World_28'.
+[2026.12.02-19.36.53:746][100]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.02-19.36.53:750][100]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_28:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.12.02-19.36.53:753][100]LogModuleManager: InternalLoadLibrary: 'PinnedCommandList' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PinnedCommandList.dll')
+[2026.12.02-19.36.54:152][100]LogModuleManager: InternalLoadLibrary: 'SequencerWidgets' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-SequencerWidgets.dll')
+[2026.12.02-19.36.54:456][100]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' with subface index 0 in Game thread.
+[2026.12.02-19.36.54:456][100]LogSlate: Display: Took 0.005756 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K) on Game thread.
+[2026.12.02-19.36.54:456][100]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' subface 0 in Game thread.
+[2026.12.02-19.36.54:456][100]LogSlate: Display: Font face '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.02-19.36.54:463][100]LogUObjectGlobals: Warning: Failed to find object 'Class /Script/ApexDestruction.DestructibleMesh'
+[2026.12.02-19.36.59:710][325]LogSlate: Window 'SK_BM_Boby_Anim' being destroyed
+[2026.12.02-19.36.59:729][325]LogSlate: Window 'SK_BM_Boby_Anim' being destroyed
+[2026.12.02-19.36.59:743][325]LogWorld: UWorld::CleanupWorld for World_30, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.36.59:743][325]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.36.59:751][325]LogWorld: UWorld::CleanupWorld for World_28, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.36.59:751][325]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.36.59:787][325]LogWorld: UWorld::CleanupWorld for World_29, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.36.59:787][325]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.36.59:823][325]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.02-19.36.59:823][325]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=6, StreamState=4
+[2026.12.02-19.36.59:825][325]LogAudioMixer: Display: StopRunningNullDevice() called, InstanceID=6
+[2026.12.02-19.36.59:828][325]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.02-19.36.59:849][325]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
+[2026.12.02-19.37.06:766][698]LogAssetEditorSubsystem: Opening Asset editor for SkeletalMesh /Game/NPCs/FemaleArt/Monster/SK__FM_FMonster.SK__FM_FMonster
+[2026.12.02-19.37.06:775][698]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-19.37.06:775][698]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-19.37.06:775][698]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-19.37.06:775][698]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-19.37.06:775][698]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-19.37.06:775][698]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-19.37.06:775][698]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.02-19.37.06:782][698]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.37.06:783][698]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.37.06:785][698]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.37.06:785][698]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.37.06:788][698]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.37.06:789][698]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.37.06:794][698]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.02-19.37.06:794][698]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.02-19.37.06:794][698]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.02-19.37.06:795][698]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.02-19.37.06:800][698]LogAudioMixerWasapi: Error: OpenAudioStream failed IAudioClient::Initialize AUDCLNT_E_UNSUPPORTED_FORMAT
+[2026.12.02-19.37.06:800][698]LogAudioMixer: Warning: FAudioMixerWasapi::OpenAudioStream: Audio device 'Headphones (AirPods Pro)' was found but InitializeHardware() failed. Falling back to null device (no audio output). Check if another application has exclusive access to this device.
+[2026.12.02-19.37.06:800][698]LogAudioMixerWasapi: Warning: FAudioMixerWasapiRenderStream::TeardownHardware failed...not initialized. 
+[2026.12.02-19.37.06:800][698]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.02-19.37.06:800][698]LogAudioMixer: Display: Using Audio Hardware Device Headphones (AirPods Pro)
+[2026.12.02-19.37.06:800][698]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-19.37.06:800][698]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-19.37.06:800][698]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-19.37.06:801][698]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.12.02-19.37.06:803][698]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.12.02-19.37.06:803][698]LogAudioMixer: Display: StartRunningNullDevice() called, InstanceID=7
+[2026.12.02-19.37.06:803][698]LogInit: FAudioDevice initialized with ID 7.
+[2026.12.02-19.37.06:803][698]LogAudio: Display: Audio Device (ID: 7) registered with world 'World_31'.
+[2026.12.02-19.37.06:803][698]LogAudioMixer: Display: FMixerNullCallback: Simulating a h/w device callback at [21ms], ThreadID=31868
+[2026.12.02-19.37.06:803][698]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=7
+[2026.12.02-19.37.06:803][698]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.02-19.37.06:804][698]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_31:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.12.02-19.37.07:063][698]LogStreaming: Display: FlushAsyncLoading(638): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-19.37.07:722][698]LogStreaming: Display: FlushAsyncLoading(640): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-19.37.10:421][807]LogSlate: Window 'SK__FM_FMonster' being destroyed
+[2026.12.02-19.37.10:442][807]LogSlate: Window 'SK__FM_FMonster' being destroyed
+[2026.12.02-19.37.10:455][807]LogWorld: UWorld::CleanupWorld for World_31, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.37.10:455][807]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.37.10:458][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0.LineSetComponent_0) Not registered. Aborting.
+[2026.12.02-19.37.10:458][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0.LineSetComponent_1) Not registered. Aborting.
+[2026.12.02-19.37.10:458][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0.PointSetComponent_0) Not registered. Aborting.
+[2026.12.02-19.37.10:458][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0.PointSetComponent_1) Not registered. Aborting.
+[2026.12.02-19.37.10:458][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0.TriangleSetComponent_0) Not registered. Aborting.
+[2026.12.02-19.37.10:458][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0.TriangleSetComponent_1) Not registered. Aborting.
+[2026.12.02-19.37.10:458][807]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: World_31, Actor: /Engine/Transient.World_31:PersistentLevel.PreviewGeometryActor_0
+[2026.12.02-19.37.10:459][807]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: World_31, Actor: /Engine/Transient.World_31:PersistentLevel.Actor_0
+[2026.12.02-19.37.10:459][807]LogActorComponent: UnregisterComponent: (/Engine/Transient.World_31:PersistentLevel.PreviewMeshActor_0.DynamicMeshComponent_0) Not registered. Aborting.
+[2026.12.02-19.37.10:459][807]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: World_31, Actor: /Engine/Transient.World_31:PersistentLevel.PreviewMeshActor_0
+[2026.12.02-19.37.10:725][807]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.02-19.37.10:725][807]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=7, StreamState=4
+[2026.12.02-19.37.10:729][807]LogAudioMixer: Display: StopRunningNullDevice() called, InstanceID=7
+[2026.12.02-19.37.10:731][807]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.02-19.37.10:759][807]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.12.02-19.37.37:103][319]LogSlate: Warning: Unable to rasterize '../../../Engine/Content/Editor/Slate/Starship/AssetIcons/SpecularProfile_16.svg'. File could not be found
+[2026.12.02-19.37.37:103][319]LogSlate: Warning: Unable to rasterize '../../../Engine/Content/Editor/Slate/Starship/AssetIcons/ToonProfile_16.svg'. File could not be found
+[2026.12.02-19.37.47:216][868]LogContentBrowser: Deferred new asset file creation: IK_NewIKRig
+[2026.12.02-19.37.47:227][868]LogContentBrowser: Creating deferred item: IK_NewIKRig
+[2026.12.02-19.37.47:251][869]LogContentBrowser: Renaming the item being created (Deferred Item: IK_NewIKRig).
+[2026.12.02-19.37.55:324][354]LogContentBrowser: Attempting asset rename: IK_NewIKRig -> IK_Base
+[2026.12.02-19.37.55:331][354]LogContentBrowser: End creating deferred item IK_NewIKRig
+[2026.12.02-19.37.55:372][356]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1411.890015
+[2026.12.02-19.37.55:453][361]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.02-19.37.55:453][361]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1411.956055, Update Interval: 336.902374
+[2026.12.02-19.37.57:579][486]LogAssetEditorSubsystem: Opening Asset editor for IKRigDefinition /Game/NPCs/AI/IK_Base.IK_Base
+[2026.12.02-19.37.57:585][486]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-19.37.57:585][486]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-19.37.57:585][486]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-19.37.57:585][486]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-19.37.57:585][486]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-19.37.57:585][486]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-19.37.57:585][486]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.02-19.37.57:593][486]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.37.57:593][486]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.37.57:595][486]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.37.57:596][486]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.37.57:598][486]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.37.57:598][486]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.37.57:603][486]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.02-19.37.57:603][486]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.02-19.37.57:603][486]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.02-19.37.57:605][486]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.02-19.37.57:610][486]LogAudioMixerWasapi: Error: OpenAudioStream failed IAudioClient::Initialize AUDCLNT_E_UNSUPPORTED_FORMAT
+[2026.12.02-19.37.57:610][486]LogAudioMixer: Warning: FAudioMixerWasapi::OpenAudioStream: Audio device 'Headphones (AirPods Pro)' was found but InitializeHardware() failed. Falling back to null device (no audio output). Check if another application has exclusive access to this device.
+[2026.12.02-19.37.57:610][486]LogAudioMixerWasapi: Warning: FAudioMixerWasapiRenderStream::TeardownHardware failed...not initialized. 
+[2026.12.02-19.37.57:610][486]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.02-19.37.57:610][486]LogAudioMixer: Display: Using Audio Hardware Device Headphones (AirPods Pro)
+[2026.12.02-19.37.57:610][486]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-19.37.57:610][486]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-19.37.57:610][486]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-19.37.57:611][486]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.12.02-19.37.57:613][486]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.12.02-19.37.57:613][486]LogAudioMixer: Display: StartRunningNullDevice() called, InstanceID=8
+[2026.12.02-19.37.57:613][486]LogInit: FAudioDevice initialized with ID 8.
+[2026.12.02-19.37.57:613][486]LogAudio: Display: Audio Device (ID: 8) registered with world 'World_32'.
+[2026.12.02-19.37.57:613][486]LogAudioMixer: Display: FMixerNullCallback: Simulating a h/w device callback at [21ms], ThreadID=6580
+[2026.12.02-19.37.57:613][486]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.02-19.38.04:650][764]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.12.02-19.38.38:979][488]LogSlate: Window 'IK_Base' being destroyed
+[2026.12.02-19.38.39:012][488]LogSlate: Window 'IK_Base' being destroyed
+[2026.12.02-19.38.39:028][488]LogWorld: UWorld::CleanupWorld for World_32, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.38.39:028][488]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.38.39:091][488]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.02-19.38.39:091][488]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=8, StreamState=4
+[2026.12.02-19.38.39:094][488]LogAudioMixer: Display: StopRunningNullDevice() called, InstanceID=8
+[2026.12.02-19.38.39:097][488]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.02-19.38.39:118][488]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2026.12.02-19.39.02:784][856]LogContentBrowser: Deferred new asset file creation: IK_NewIKRig
+[2026.12.02-19.39.02:798][856]LogContentBrowser: Creating deferred item: IK_NewIKRig
+[2026.12.02-19.39.02:816][857]LogContentBrowser: Renaming the item being created (Deferred Item: IK_NewIKRig).
+[2026.12.02-19.39.10:335][307]LogContentBrowser: Attempting asset rename: IK_NewIKRig -> IK_FemaleMons
+[2026.12.02-19.39.10:336][307]LogContentBrowser: End creating deferred item IK_NewIKRig
+[2026.12.02-19.39.11:968][405]LogAssetEditorSubsystem: Opening Asset editor for IKRigDefinition /Game/NPCs/FemaleArt/Monster/IK_FemaleMons.IK_FemaleMons
+[2026.12.02-19.39.11:974][405]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-19.39.11:974][405]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-19.39.11:974][405]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-19.39.11:974][405]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-19.39.11:974][405]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-19.39.11:974][405]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-19.39.11:974][405]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.02-19.39.11:982][405]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.39.11:982][405]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.39.11:984][405]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.39.11:984][405]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.39.11:986][405]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (AirPods Pro)'
+[2026.12.02-19.39.11:987][405]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.02-19.39.11:992][405]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.02-19.39.11:992][405]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.02-19.39.11:992][405]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.02-19.39.11:993][405]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.02-19.39.11:998][405]LogAudioMixerWasapi: Error: OpenAudioStream failed IAudioClient::Initialize AUDCLNT_E_UNSUPPORTED_FORMAT
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Warning: FAudioMixerWasapi::OpenAudioStream: Audio device 'Headphones (AirPods Pro)' was found but InitializeHardware() failed. Falling back to null device (no audio output). Check if another application has exclusive access to this device.
+[2026.12.02-19.39.11:999][405]LogAudioMixerWasapi: Warning: FAudioMixerWasapiRenderStream::TeardownHardware failed...not initialized. 
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Display: Using Audio Hardware Device Headphones (AirPods Pro)
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-19.39.11:999][405]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2026.12.02-19.39.12:002][405]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2026.12.02-19.39.12:002][405]LogAudioMixer: Display: StartRunningNullDevice() called, InstanceID=9
+[2026.12.02-19.39.12:002][405]LogInit: FAudioDevice initialized with ID 9.
+[2026.12.02-19.39.12:002][405]LogAudio: Display: Audio Device (ID: 9) registered with world 'World_34'.
+[2026.12.02-19.39.12:002][405]LogAudioMixer: Display: FMixerNullCallback: Simulating a h/w device callback at [21ms], ThreadID=14760
+[2026.12.02-19.39.12:002][405]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=9
+[2026.12.02-19.39.12:002][405]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.02-19.39.19:175][714]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_34:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.12.02-19.39.20:740][776]LogSlate: Window 'IK_FemaleMons' being destroyed
+[2026.12.02-19.39.20:749][776]LogSlate: Window 'IK_FemaleMons' being destroyed
+[2026.12.02-19.39.20:761][776]LogWorld: UWorld::CleanupWorld for World_34, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.39.20:762][776]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.39.20:823][776]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.02-19.39.20:823][776]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=9, StreamState=4
+[2026.12.02-19.39.20:826][776]LogAudioMixer: Display: StopRunningNullDevice() called, InstanceID=9
+[2026.12.02-19.39.20:829][776]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.02-19.39.20:848][776]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
