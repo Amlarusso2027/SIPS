@@ -3546,3 +3546,292 @@ Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
 [2026.12.02-19.51.09:354][453]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
 [2026.12.02-19.51.09:363][453]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
 [2026.12.02-19.51.09:397][454]LogPlayLevel: Display: Destroying online subsystem :Context_26
+[2026.12.02-19.52.02:173][996]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.12.02-19.52.02:176][996]LogStreaming: Display: FlushAsyncLoading(596): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-19.52.02:200][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:201][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.02-19.52.02:231][996]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.02-19.52.02:243][996]LogAssetEditorSubsystem: Opening Asset editor for World /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta
+[2026.12.02-19.52.02:244][996]Cmd: MAP LOAD FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.02-19.52.02:312][996]LogWorld: UWorld::CleanupWorld for L_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.52.02:312][996]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.52.02:345][996]LogAudio: Display: Audio Device unregistered from world 'L_MainMenu'.
+[2026.12.02-19.52.02:346][996]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2026.12.02-19.52.02:348][996]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.52.02:350][996]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.52.02:383][996]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.12.02-19.52.02:411][996]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.12.02-19.52.02:436][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.02-19.52.02:436][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.02-19.52.02:436][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.52.02:437][996]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.02-19.52.02:464][996]LogAudio: Display: Audio Device (ID: 1) registered with world 'Bunker_beta'.
+[2026.12.02-19.52.02:464][996]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.02-19.52.02:491][996]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.02-19.52.02:532][996]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2026.12.02-19.52.02:540][996]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.02-19.52.02:540][996]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.128ms to complete.
+[2026.12.02-19.52.22:109][507]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC
+[2026.12.02-19.53.45:963][275]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2017.812134
+[2026.12.02-19.53.46:036][280]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.02-19.53.46:036][281]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2017.868774, Update Interval: 350.622894
+[2026.12.02-19.56.01:670][613]LogBlueprint: Compiling Blueprint '/Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC'
+[2026.12.02-19.56.01:747][613]LogUObjectHash: Compacting FUObjectHashTables data took   1.21ms
+[2026.12.02-19.56.02:290][638]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-19.56.02:343][638]LogFileHelpers: Saving Package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-19.56.02:343][638]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NPCs/AI/BP_MaleNPC] ([2] browsable assets)...
+[2026.12.02-19.56.02:368][638]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC]
+[2026.12.02-19.56.02:368][638]OBJ SavePackage: Finished generating thumbnails for package [/Game/NPCs/AI/BP_MaleNPC]
+[2026.12.02-19.56.02:368][638]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NPCs/AI/BP_MaleNPC" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset" SILENT=true
+[2026.12.02-19.56.02:387][638]LogSavePackage: Moving output files for package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-19.56.02:388][638]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/BP_MaleNPC32E3A9B747FFFDAEDC1A5DAA6C90710F.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset'
+[2026.12.02-19.56.02:394][638]LogFileHelpers: InternalPromptForCheckoutAndSave took 104.270 ms (total: 1.20 sec)
+[2026.12.02-19.56.02:443][638]LogContentValidation: Enabled validators:
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-19.56.02:443][638]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-19.56.02:443][638]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-19.56.02:443][638]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-19.56.02:443][638]AssetCheck: /Game/NPCs/AI/BP_MaleNPC Validating asset
+[2026.12.02-19.56.02:443][638]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-19.56.02:443][638]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-19.56.02:472][638]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.02-19.56.18:219][395]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-19.56.18:260][395]LogFileHelpers: Saving Package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-19.56.18:261][395]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NPCs/AI/BP_MaleNPC] ([2] browsable assets)...
+[2026.12.02-19.56.18:285][395]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC]
+[2026.12.02-19.56.18:285][395]OBJ SavePackage: Finished generating thumbnails for package [/Game/NPCs/AI/BP_MaleNPC]
+[2026.12.02-19.56.18:285][395]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NPCs/AI/BP_MaleNPC" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset" SILENT=true
+[2026.12.02-19.56.18:303][395]LogSavePackage: Moving output files for package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-19.56.18:304][395]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/BP_MaleNPCDA8A7AC94FF7CDD37537998258831690.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset'
+[2026.12.02-19.56.18:311][395]LogFileHelpers: InternalPromptForCheckoutAndSave took 92.471 ms (total: 1.29 sec)
+[2026.12.02-19.56.18:360][395]LogContentValidation: Enabled validators:
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-19.56.18:360][395]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-19.56.18:360][395]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-19.56.18:360][395]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-19.56.18:360][395]AssetCheck: /Game/NPCs/AI/BP_MaleNPC Validating asset
+[2026.12.02-19.56.18:360][395]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-19.56.18:360][395]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-19.56.18:360][395]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-19.56.18:360][395]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-19.56.18:360][395]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-19.56.18:360][395]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-19.56.18:361][395]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-19.56.18:361][395]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-19.56.18:361][395]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-19.56.18:361][395]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-19.56.53:745][721]LogBlueprint: Compiling Blueprint '/Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC'
+[2026.12.02-19.56.53:814][721]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2026.12.02-19.57.25:885][421]LogBlueprint: Compiling Blueprint '/Game/Dialogue/WBP_Dialogue.WBP_Dialogue'
+[2026.12.02-19.57.25:948][421]LogUObjectHash: Compacting FUObjectHashTables data took   1.60ms
+[2026.12.02-19.57.26:537][466]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-19.57.26:583][466]LogFileHelpers: Saving Package: /Game/Dialogue/WBP_Dialogue
+[2026.12.02-19.57.26:583][466]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Dialogue/WBP_Dialogue] ([2] browsable assets)...
+[2026.12.02-19.57.26:585][466]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Dialogue/WBP_Dialogue.WBP_Dialogue]
+[2026.12.02-19.57.26:585][466]OBJ SavePackage: Finished generating thumbnails for package [/Game/Dialogue/WBP_Dialogue]
+[2026.12.02-19.57.26:585][466]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Dialogue/WBP_Dialogue" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset" SILENT=true
+[2026.12.02-19.57.26:601][466]LogSavePackage: Moving output files for package: /Game/Dialogue/WBP_Dialogue
+[2026.12.02-19.57.26:601][466]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/WBP_Dialogue07A0A07D45037B49EC092CB41C708722.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset'
+[2026.12.02-19.57.26:609][466]LogFileHelpers: InternalPromptForCheckoutAndSave took 71.171 ms (total: 1.37 sec)
+[2026.12.02-19.57.26:666][466]LogContentValidation: Enabled validators:
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-19.57.26:666][466]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-19.57.26:666][466]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-19.57.26:666][466]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-19.57.26:666][466]AssetCheck: /Game/Dialogue/WBP_Dialogue Validating asset
+[2026.12.02-19.57.26:666][466]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-19.57.26:666][466]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-20.00.15:537][193]LogBlueprint: Compiling Blueprint '/Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC'
+[2026.12.02-20.00.15:608][193]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.12.02-20.00.16:206][226]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-20.00.16:261][226]LogFileHelpers: Saving Package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-20.00.16:261][226]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NPCs/AI/BP_MaleNPC] ([2] browsable assets)...
+[2026.12.02-20.00.16:287][226]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC]
+[2026.12.02-20.00.16:287][226]OBJ SavePackage: Finished generating thumbnails for package [/Game/NPCs/AI/BP_MaleNPC]
+[2026.12.02-20.00.16:287][226]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NPCs/AI/BP_MaleNPC" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset" SILENT=true
+[2026.12.02-20.00.16:305][226]LogSavePackage: Moving output files for package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-20.00.16:306][226]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/BP_MaleNPC6F2D3AB74F32B7841CA23C9A6DA97994.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset'
+[2026.12.02-20.00.16:313][226]LogFileHelpers: InternalPromptForCheckoutAndSave took 107.418 ms (total: 1.47 sec)
+[2026.12.02-20.00.16:360][226]LogContentValidation: Enabled validators:
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-20.00.16:360][226]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-20.00.16:360][226]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-20.00.16:360][226]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-20.00.16:361][226]AssetCheck: /Game/NPCs/AI/BP_MaleNPC Validating asset
+[2026.12.02-20.00.16:361][226]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-20.00.16:361][226]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-20.00.35:820][690]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2427.650391
+[2026.12.02-20.00.35:884][695]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.02-20.00.35:884][695]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2427.701904, Update Interval: 329.936829
+[2026.12.02-20.01.38:878][487]LogBlueprint: Compiling Blueprint '/Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC'
+[2026.12.02-20.01.38:951][487]LogUObjectHash: Compacting FUObjectHashTables data took   1.98ms
+[2026.12.02-20.01.39:397][509]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-20.01.39:450][509]LogFileHelpers: Saving Package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-20.01.39:450][509]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NPCs/AI/BP_MaleNPC] ([2] browsable assets)...
+[2026.12.02-20.01.39:474][509]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC]
+[2026.12.02-20.01.39:474][509]OBJ SavePackage: Finished generating thumbnails for package [/Game/NPCs/AI/BP_MaleNPC]
+[2026.12.02-20.01.39:474][509]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NPCs/AI/BP_MaleNPC" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset" SILENT=true
+[2026.12.02-20.01.39:494][509]LogSavePackage: Moving output files for package: /Game/NPCs/AI/BP_MaleNPC
+[2026.12.02-20.01.39:494][509]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/BP_MaleNPC370736F5420B29DC282C77926C1A3D1B.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset'
+[2026.12.02-20.01.39:502][509]LogFileHelpers: InternalPromptForCheckoutAndSave took 104.416 ms (total: 1.58 sec)
+[2026.12.02-20.01.39:548][509]LogContentValidation: Enabled validators:
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-20.01.39:548][509]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-20.01.39:548][509]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-20.01.39:548][509]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-20.01.39:548][509]AssetCheck: /Game/NPCs/AI/BP_MaleNPC Validating asset
+[2026.12.02-20.01.39:548][509]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-20.01.39:548][509]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-20.02.33:600][ 22]LogBlueprint: Compiling Blueprint '/Game/Dialogue/WBP_Dialogue.WBP_Dialogue'
+[2026.12.02-20.02.33:662][ 22]LogUObjectHash: Compacting FUObjectHashTables data took   1.37ms
+[2026.12.02-20.02.34:505][ 79]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-20.02.34:552][ 79]LogFileHelpers: Saving Package: /Game/Dialogue/WBP_Dialogue
+[2026.12.02-20.02.34:553][ 79]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Dialogue/WBP_Dialogue] ([2] browsable assets)...
+[2026.12.02-20.02.34:555][ 79]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Dialogue/WBP_Dialogue.WBP_Dialogue]
+[2026.12.02-20.02.34:555][ 79]OBJ SavePackage: Finished generating thumbnails for package [/Game/Dialogue/WBP_Dialogue]
+[2026.12.02-20.02.34:555][ 79]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Dialogue/WBP_Dialogue" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset" SILENT=true
+[2026.12.02-20.02.34:572][ 79]LogSavePackage: Moving output files for package: /Game/Dialogue/WBP_Dialogue
+[2026.12.02-20.02.34:573][ 79]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/WBP_DialogueF0A9C300481CE32779131E9C2DC1B1A9.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset'
+[2026.12.02-20.02.34:582][ 79]LogFileHelpers: InternalPromptForCheckoutAndSave took 75.320 ms (total: 1.65 sec)
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: Enabled validators:
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-20.02.34:636][ 79]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-20.02.34:637][ 79]AssetCheck: /Game/Dialogue/WBP_Dialogue Validating asset
+[2026.12.02-20.02.34:637][ 79]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-20.02.34:637][ 79]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-20.03.18:121][ 91]LogBlueprint: Compiling Blueprint '/Game/Dialogue/WBP_Dialogue.WBP_Dialogue'
+[2026.12.02-20.03.18:186][ 91]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.12.02-20.03.18:778][129]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-20.03.18:822][129]LogFileHelpers: Saving Package: /Game/Dialogue/WBP_Dialogue
+[2026.12.02-20.03.18:822][129]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Dialogue/WBP_Dialogue] ([2] browsable assets)...
+[2026.12.02-20.03.18:824][129]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Dialogue/WBP_Dialogue.WBP_Dialogue]
+[2026.12.02-20.03.18:824][129]OBJ SavePackage: Finished generating thumbnails for package [/Game/Dialogue/WBP_Dialogue]
+[2026.12.02-20.03.18:824][129]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Dialogue/WBP_Dialogue" FILE="../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset" SILENT=true
+[2026.12.02-20.03.18:840][129]LogSavePackage: Moving output files for package: /Game/Dialogue/WBP_Dialogue
+[2026.12.02-20.03.18:840][129]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/WBP_Dialogue779279FD415D2FA292641F8635F84BBD.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset'
+[2026.12.02-20.03.18:847][129]LogFileHelpers: InternalPromptForCheckoutAndSave took 68.632 ms (total: 1.72 sec)
+[2026.12.02-20.03.18:906][129]LogContentValidation: Enabled validators:
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-20.03.18:906][129]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-20.03.18:906][129]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-20.03.18:906][129]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-20.03.18:907][129]AssetCheck: /Game/Dialogue/WBP_Dialogue Validating asset
+[2026.12.02-20.03.18:907][129]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-20.03.18:907][129]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
