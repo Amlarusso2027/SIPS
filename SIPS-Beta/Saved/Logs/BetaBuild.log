@@ -4831,3 +4831,123 @@ LogConfig: CVar [[D3D12.Bindless.SamplerDescriptorHeapSize:2048]] deferred - dum
 [2026.12.02-09.02.29:522][285]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
 [2026.12.02-09.02.29:531][285]LogUObjectHash: Compacting FUObjectHashTables data took   2.99ms
 [2026.12.02-09.02.29:620][286]LogPlayLevel: Display: Destroying online subsystem :Context_26
+[2026.12.02-09.05.28:408][ 61]LogSlate: Window 'WBP_WireCell' being destroyed
+[2026.12.02-09.05.28:419][ 61]LogSlate: Window 'WBP_WireCell' being destroyed
+[2026.12.02-09.05.28:534][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 5), retrying in .5s...
+[2026.12.02-09.05.28:540][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.28:540][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.29:036][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.29:041][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.29:041][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.29:537][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.29:541][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.29:542][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.30:038][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.30:042][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.30:043][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.30:539][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.30:543][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.30:544][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.31:040][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.31:043][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.31:044][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.31:541][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.31:544][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.31:545][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.32:041][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.32:044][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.32:045][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.32:542][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.32:545][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.32:546][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.33:043][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.33:046][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.33:046][ 61]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.02-09.05.33:544][ 61]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings4DED40FC49B7D317E39321977706A658.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.02-09.05.33:547][ 61]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings9B586FB943D0F224B544FFA5A5A00C9B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.02-09.05.33:547][ 61]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings20FFCCFB435795AC41D6C181B5C5B2EC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.02-09.05.33:689][ 61]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-09.05.33:690][ 61]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-09.05.33:872][ 61]LogWorld: UWorld::CleanupWorld for World_18, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-09.05.33:872][ 61]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-09.05.33:927][ 61]LogWorld: UWorld::CleanupWorld for World_20, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-09.05.33:927][ 61]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-09.05.33:946][ 61]LogWorld: UWorld::CleanupWorld for World_19, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-09.05.33:947][ 61]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-09.05.34:031][ 61]LogWorld: UWorld::CleanupWorld for World_24, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-09.05.34:031][ 61]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-09.05.34:049][ 61]LogWorld: UWorld::CleanupWorld for World_23, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-09.05.34:049][ 61]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-09.05.34:454][ 61]LogUObjectHash: Compacting FUObjectHashTables data took   1.92ms
+[2026.12.02-09.05.34:488][ 61]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5630.503906
+[2026.12.02-09.05.34:804][ 66]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.02-09.05.34:804][ 66]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5630.805176, Update Interval: 311.805176
+[2026.12.02-09.05.41:169][241]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-09.05.41:281][241]LogFileHelpers: Saving Map: /Game/Maps/Bunker_Level_Alpha
+[2026.12.02-09.05.41:282][241]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/Bunker_Level_Alpha] ([2] browsable assets)...
+[2026.12.02-09.05.41:282][241]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/Bunker_Level_Alpha]
+[2026.12.02-09.05.41:282][241]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/Bunker_Level_Alpha" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.12.02-09.05.41:396][241]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.02-09.05.42:698][241]LogSavePackage: Moving output files for package: /Game/Maps/Bunker_Level_Alpha
+[2026.12.02-09.05.42:700][241]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Bunker_Level_Alpha22C8019149DB55290CB3E5B1F29B6C3A.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap'
+[2026.12.02-09.05.42:757][241]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.58 sec (total: 21.3 sec)
+[2026.12.02-09.05.42:840][241]LogContentValidation: Enabled validators:
+[2026.12.02-09.05.42:840][241]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-09.05.42:840][241]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-09.05.42:841][241]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-09.05.42:841][241]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-09.05.42:841][241]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-09.05.42:841][241]AssetCheck: /Game/Maps/Bunker_Level_Alpha Validating asset
+[2026.12.02-09.05.42:841][241]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-09.05.42:841][241]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-09.05.42:841][241]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-09.05.42:842][241]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-09.05.53:563][703]Cmd: DELETE
+[2026.12.02-09.05.53:563][703]Cmd: ACTOR DELETE
+[2026.12.02-09.05.53:579][703]LogEditorActor: Deleted Actor: BP_boby_button_C
+[2026.12.02-09.05.53:639][703]LogUObjectHash: Compacting FUObjectHashTables data took   2.25ms
+[2026.12.02-09.05.53:645][703]LogEditorActor: Deleted 1 Actors (0.081 secs)
+[2026.12.02-09.05.55:373][779]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-09.05.55:482][779]LogFileHelpers: Saving Map: /Game/Maps/Bunker_Level_Alpha
+[2026.12.02-09.05.55:483][779]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/Bunker_Level_Alpha] ([2] browsable assets)...
+[2026.12.02-09.05.55:483][779]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/Bunker_Level_Alpha]
+[2026.12.02-09.05.55:483][779]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/Bunker_Level_Alpha" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.12.02-09.05.55:599][779]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.12.02-09.05.56:836][779]LogSavePackage: Moving output files for package: /Game/Maps/Bunker_Level_Alpha
+[2026.12.02-09.05.56:837][779]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Bunker_Level_AlphaD5640D7646355D2F699D0AA9C93AA435.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap'
+[2026.12.02-09.05.56:888][779]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.51 sec (total: 22.8 sec)
+[2026.12.02-09.05.56:977][779]LogContentValidation: Enabled validators:
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-09.05.56:977][779]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-09.05.56:977][779]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-09.05.56:977][779]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-09.05.56:978][779]AssetCheck: /Game/Maps/Bunker_Level_Alpha Validating asset
+[2026.12.02-09.05.56:978][779]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-09.05.56:978][779]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
