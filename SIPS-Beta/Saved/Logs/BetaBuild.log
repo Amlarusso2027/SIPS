@@ -3135,3 +3135,157 @@ Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
 [2026.12.02-19.37.47:854][306]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.02-19.37.47:854][306]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.12.02-19.37.47:874][306]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.02-19.40.18:390][194]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4E015AEA4D1B4C9F1716AB98023EF33E (130.215.24.197:53008)
+[2026.12.02-19.41.56:057][486]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1307.913208
+[2026.12.02-19.41.57:056][489]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.02-19.41.57:056][489]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1308.579224, Update Interval: 313.621643
+[2026.12.02-19.44.04:394][872]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 618ED0554C7EA8CD7AB204AA50EF6F3B (130.215.24.197:53007)
+[2026.12.02-19.46.14:975][543]LogSlate: Vector cache flush requested. Reason: Large atlases out of space; 2/1 Textures; frames since last flush: 96543
+[2026.12.02-19.46.14:975][543]LogSlate: Warning: Setting the threshold to trigger a flush to 2 non-atlased textures as there is a lot of font data being cached.
+[2026.12.02-19.46.14:979][543]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.46.16:789][697]LogStreaming: Display: FlushAsyncLoading(590): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-19.46.16:810][697]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 4181.867188 MiB 
+[2026.12.02-19.46.16:810][697]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 4181.867188 MiB 
+[2026.12.02-19.47.19:766][644]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC_C
+[2026.12.02-19.47.19:766][644]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC_C
+[2026.12.02-19.47.19:767][644]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC as actor: BP_FemaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_FemaleNPC_C_0
+[2026.12.02-19.47.19:770][644]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC as actor: BP_FemaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_FemaleNPC_C_0
+[2026.12.02-19.47.19:774][644]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2026.12.02-19.47.21:147][783]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.12.02-19.47.21:150][783]LogEditorActor: Deleted 0 Actors (0.037 secs)
+[2026.12.02-19.47.21:161][783]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC_C
+[2026.12.02-19.47.21:161][783]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC_C
+[2026.12.02-19.47.21:165][783]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC as actor: BP_FemaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_FemaleNPC_C_1
+[2026.12.02-19.47.21:166][783]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_FemaleNPC.BP_FemaleNPC as actor: BP_FemaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_FemaleNPC_C_1
+[2026.12.02-19.47.25:595][175]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC_C
+[2026.12.02-19.47.25:595][175]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC_C
+[2026.12.02-19.47.25:596][175]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC as actor: BP_MaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_MaleNPC_C_0
+[2026.12.02-19.47.25:598][175]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC as actor: BP_MaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_MaleNPC_C_0
+[2026.12.02-19.47.26:365][240]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2026.12.02-19.47.26:366][240]LogEditorActor: Deleted 0 Actors (0.031 secs)
+[2026.12.02-19.47.26:378][240]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC_C
+[2026.12.02-19.47.26:378][240]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC_C
+[2026.12.02-19.47.26:381][240]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC as actor: BP_MaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_MaleNPC_C_1
+[2026.12.02-19.47.26:382][240]LogActorFactory: Actor Factory spawned Blueprint /Game/NPCs/AI/BP_MaleNPC.BP_MaleNPC as actor: BP_MaleNPC_C /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.BP_MaleNPC_C_1
+[2026.12.02-19.47.26:409][240]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1638.259399
+[2026.12.02-19.47.26:546][245]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.02-19.47.26:546][245]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1638.389893, Update Interval: 346.563293
+[2026.12.02-19.47.29:248][539]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.02-19.47.29:291][539]LogFileHelpers: Saving Map: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.02-19.47.29:292][539]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/beta_bunker_migrate/Bunker_beta] ([2] browsable assets)...
+[2026.12.02-19.47.29:292][539]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/beta_bunker_migrate/Bunker_beta]
+[2026.12.02-19.47.29:334][539]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2026.12.02-19.47.29:451][539]LogSavePackage: Moving output files for package: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.02-19.47.29:451][539]LogSavePackage: Moving '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Saved/Bunker_beta0C6F27DB484B9C5A1E07DFB57BB0D754.tmp' to '../../../../../../Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap'
+[2026.12.02-19.47.29:473][539]LogFileHelpers: InternalPromptForCheckoutAndSave took 225.909 ms (total: 770.688 ms)
+[2026.12.02-19.47.29:524][539]LogContentValidation: Enabled validators:
+[2026.12.02-19.47.29:524][539]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.02-19.47.29:524][539]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.02-19.47.29:524][539]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.02-19.47.29:524][539]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.02-19.47.29:525][539]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.02-19.47.29:525][539]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.02-19.47.29:525][539]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.02-19.47.29:525][539]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.02-19.47.29:525][539]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.02-19.47.29:525][539]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.02-19.47.29:525][539]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.02-19.47.29:525][539]AssetCheck: /Game/Maps/beta_bunker_migrate/Bunker_beta Validating asset
+[2026.12.02-19.47.29:525][539]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.02-19.47.29:525][539]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.02-19.47.32:601][844]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.12.02-19.47.33:900][984]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.02-19.47.33:916][984]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.02-19.47.33:916][984]LogBlueprint: Compiling Blueprint '/Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.Bunker_beta'
+[2026.12.02-19.47.33:917][984]LogPlayLevel: [PlayLevel] Compiling Bunker_beta before play...
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.02-19.47.33:918][984]LogBlueprint: Error: [AssetLog] C:\Users\jrtrask\Desktop\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.02-19.47.33:978][984]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.12.02-19.47.33:979][984]LogPlayLevel: PlayLevel: Blueprint regeneration took 63 ms (1 blueprints)
+[2026.12.02-19.47.33:979][984]BlueprintLog: Warning: Blueprint failed to compile:  Bunker_beta
+[2026.12.02-19.47.36:210][984]LogSlate: Window 'Blueprint Asset Compilation Error' being destroyed
+[2026.12.02-19.47.36:231][984]Message dialog closed, result: 0, title: Blueprint Asset Compilation Error
+[2026.12.02-19.47.36:231][984]LogPlayLevel: Creating play world package: /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.02-19.47.36:271][984]LogPlayLevel: PIE: StaticDuplicateObject took: (0.039781s)
+[2026.12.02-19.47.36:271][984]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta to /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta (0.039851s)
+[2026.12.02-19.47.36:298][984]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2026.12.02-19.47.36:300][984]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.02-19.47.36:302][984]LogPlayLevel: PIE: World Init took: (0.002146s)
+[2026.12.02-19.47.36:302][984]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-19.47.36:302][984]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-19.47.36:302][984]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-19.47.36:302][984]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-19.47.36:302][984]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-19.47.36:302][984]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-19.47.36:303][984]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.02-19.47.36:307][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Roland Rubix 22)'
+[2026.12.02-19.47.36:308][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Line (Roland Rubix 22)'
+[2026.12.02-19.47.36:308][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Roland Rubix 22)'
+[2026.12.02-19.47.36:308][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Line (Roland Rubix 22)'
+[2026.12.02-19.47.36:310][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Roland Rubix 22)'
+[2026.12.02-19.47.36:310][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Line (Roland Rubix 22)'
+[2026.12.02-19.47.36:315][984]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.02-19.47.36:315][984]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.02-19.47.36:315][984]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.02-19.47.36:316][984]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.02-19.47.36:321][984]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.02-19.47.36:321][984]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.02-19.47.36:321][984]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.02-19.47.36:321][984]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Roland Rubix 22)
+[2026.12.02-19.47.36:321][984]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-19.47.36:321][984]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-19.47.36:321][984]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-19.47.36:322][984]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.12.02-19.47.36:324][984]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.12.02-19.47.36:325][984]LogInit: FAudioDevice initialized with ID 8.
+[2026.12.02-19.47.36:325][984]LogAudio: Display: Audio Device (ID: 8) registered with world 'Bunker_beta'.
+[2026.12.02-19.47.36:325][984]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.02-19.47.36:326][984]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-19.47.36:328][984]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.02-19.47.36:342][984]LogWorld: Bringing World /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta up for play (max tick rate 0) at 2026.12.02-14.47.36
+[2026.12.02-19.47.36:351][984]LogWorld: Bringing up level for play took: 0.021902
+[2026.12.02-19.47.36:354][984]LogOnline: OSS: Created online subsystem instance for: :Context_19
+[2026.12.02-19.47.36:355][984]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.02-19.47.36:358][984]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.02-19.47.36:358][984]PIE: Server logged in
+[2026.12.02-19.47.36:361][984]PIE: Play in editor total start time 2.453 seconds.
+[2026.12.02-19.47.37:940][161]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.02-19.47.47:523][300]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-19.47.47:523][300]LogWorld: BeginTearingDown for /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.02-19.47.47:523][300]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.02-19.47.47:523][300]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.47.47:530][300]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.47.47:531][300]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.02-19.47.47:536][300]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.47.47:577][300]LogAudio: Display: Audio Device unregistered from world 'Bunker_beta'.
+[2026.12.02-19.47.47:578][300]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.02-19.47.47:578][300]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=8, StreamState=4
+[2026.12.02-19.47.47:583][300]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.02-19.47.47:587][300]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-19.47.47:593][300]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2026.12.02-19.47.47:673][301]LogPlayLevel: Display: Destroying online subsystem :Context_19
