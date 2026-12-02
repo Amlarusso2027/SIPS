@@ -5,6 +5,11 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Blueprints/BP_BobyEscape.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Cinematics/BetaBobyEscape.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/NPCs/AI/BP_BobyStill.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/M_InteractHighlight.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BP_TestButton.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BPI_Interactable.uasset",
@@ -18,8 +23,6 @@
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/M_WirePiece.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WireCell.uasset",
-				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Blueprints/BP_BobyEscape.uasset",
-				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap",
 				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Ethan&Andrew/Content/Maps/Bunker_Level_Alpha.umap",
 				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Ethan&Andrew/Content/Cinematics/BobyEscape.uasset",
 				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Ethan&Andrew/Content/Blueprints/BP_BobyEscape.uasset"
