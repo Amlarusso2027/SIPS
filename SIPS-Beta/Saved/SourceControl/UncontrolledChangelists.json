@@ -5,6 +5,10 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Dialogue/WBP_Dialogue.uasset",
+				"C:/Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap",
+				"C:/Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/MainMenu/WBP_MainMenu.uasset",
+				"C:/Users/jrtrask/Desktop/SIPS/SIPS-Beta/Content/NPCs/AI/BP_MaleNPC.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/M_InteractHighlight.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BP_TestButton.uasset",
 				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BPI_Interactable.uasset",
