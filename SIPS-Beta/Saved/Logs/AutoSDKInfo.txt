@@ -1,60 +1,61 @@
-[00:00:00.345] Setting temp directory to 'C:\Users\hdao\AppData\Local\Temp\UnrealBuildTool\e7bf87b5'
-[00:00:00.357]     Registering build platform: UnrealBuildTool.AndroidPlatformFactory
-[00:00:00.386] Unable to find valid SDK(s) for Android:
-[00:00:00.386]   Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
-[00:00:00.386]   Found AutoSdk Version, Required=r27c.
-[00:00:00.387]         Registering build platform: Android - buildable: False
-[00:00:00.390]     Registering build platform: UnrealBuildTool.IOSPlatformFactory
-[00:00:00.421] Unable to find valid SDK(s) for IOS:
-[00:00:00.421]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
-[00:00:00.421]   Found AutoSdk Version, Required=26.1.1.
-[00:00:00.421]         Registering build platform: IOS - buildable: False
-[00:00:00.422]     Registering build platform: UnrealBuildTool.LinuxPlatformFactory
-[00:00:00.434] Unable to find valid SDK(s) for Linux:
-[00:00:00.434]   Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
-[00:00:00.434]   Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
-[00:00:00.434]         Registering build platform: Linux - buildable: False
-[00:00:00.446] Unable to find valid SDK(s) for LinuxArm64:
-[00:00:00.446]   Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
-[00:00:00.446]   Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
-[00:00:00.446]         Registering build platform: LinuxArm64 - buildable: False
-[00:00:00.447]     Registering build platform: UnrealBuildTool.MacPlatformFactory
-[00:00:00.458] Unable to find valid SDK(s) for Mac:
-[00:00:00.458]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
-[00:00:00.458]   Found AutoSdk Version, Required=26.1.1.
-[00:00:00.458]         Registering build platform: Mac - buildable: False
-[00:00:00.458]     Registering build platform: UnrealBuildTool.TVOSPlatformFactory
-[00:00:00.470] Unable to find valid SDK(s) for TVOS:
-[00:00:00.470]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
-[00:00:00.470]   Found AutoSdk Version, Required=26.1.1.
-[00:00:00.470]         Registering build platform: TVOS - buildable: False
-[00:00:00.470]     Registering build platform: UnrealBuildTool.WindowsPlatformFactory
-[00:00:00.495] Found Windows 10 SDK root at C:\Program Files\Windows Kits\10 (1)
-[00:00:00.495] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
-[00:00:00.496] Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
-[00:00:00.496] Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
-[00:00:00.504] Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.26100.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
-[00:00:00.504]         Registering build platform: Win64 - buildable: True
-[00:00:00.504]     Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
-[00:00:00.504]         Registering build platform: VisionOS - buildable: False
-[00:00:00.508] ##PlatformValidate: Win64 VALID 10.0.22621.0
-[00:00:00.508] ##PlatformValidate: Mac INVALID 26.1.1
-[00:00:00.509] ##PlatformValidate: IOS INVALID 26.1.1
-[00:00:00.509] ##PlatformValidate: Android INVALID r27c
-[00:00:00.509] ##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
-[00:00:00.509] ##PlatformValidate: LinuxArm64 INVALID v26_clang-20.1.8-rockylinux8
-[00:00:00.509] ##PlatformValidate: TVOS INVALID 26.1.1
-[00:00:00.509] ##PlatformValidate: VisionOS INVALID <UNKNOWN>
-[00:00:00.509] Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
-[00:00:00.515] WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
-[00:00:00.515] 
-[00:00:00.515] Timeline:
-[00:00:00.515] [  0.000]  +0.408 Main
-[00:00:00.515]    0.064          [  0.064]  +0.124 Apply XmlConfig
-[00:00:00.515]    0.196          [  0.196]  +0.035 AddTelemetry
-[00:00:00.515]    0.250          [  0.250]  +0.158 RegisterPlatforms
-[00:00:00.515] [  0.414]  +0.003 TelemetryService.FlushEvents
-[00:00:00.515] [  0.418]
-[00:00:00.515] 
-[00:00:00.516] Result: Succeeded
-[00:00:00.516] Total execution time: 0.42 seconds
+[00:00:01.695] Setting temp directory to 'C:\Users\ASUS\AppData\Local\Temp\UnrealBuildTool\683953a1'
+[00:00:01.713]     Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+[00:00:01.776] Unable to find valid SDK(s) for Android:
+[00:00:01.776]   Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+[00:00:01.776]   Found AutoSdk Version, Required=r27c.
+[00:00:01.777]         Registering build platform: Android - buildable: False
+[00:00:01.781]     Registering build platform: UnrealBuildTool.IOSPlatformFactory
+[00:00:01.862] Unable to find valid SDK(s) for IOS:
+[00:00:01.862]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:01.862]   Found AutoSdk Version, Required=26.1.1.
+[00:00:01.862]         Registering build platform: IOS - buildable: False
+[00:00:01.863]     Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+[00:00:01.876] Unable to find valid SDK(s) for Linux:
+[00:00:01.876]   Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+[00:00:01.876]   Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+[00:00:01.876]         Registering build platform: Linux - buildable: False
+[00:00:01.876]         Registering build platform: LinuxArm64 - buildable: False
+[00:00:01.877]     Registering build platform: UnrealBuildTool.MacPlatformFactory
+[00:00:01.887] Unable to find valid SDK(s) for Mac:
+[00:00:01.887]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:01.887]   Found AutoSdk Version, Required=26.1.1.
+[00:00:01.887]         Registering build platform: Mac - buildable: False
+[00:00:01.887]     Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+[00:00:01.895] Unable to find valid SDK(s) for TVOS:
+[00:00:01.895]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:01.895]   Found AutoSdk Version, Required=26.1.1.
+[00:00:01.895]         Registering build platform: TVOS - buildable: False
+[00:00:01.895]     Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+[00:00:01.921] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+[00:00:01.921] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+[00:00:01.923] Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:01.924] Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:01.925] Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:01.925] Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:01.934] Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+[00:00:01.934]         Registering build platform: Win64 - buildable: True
+[00:00:01.934]     Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+[00:00:01.935]         Registering build platform: VisionOS - buildable: False
+[00:00:01.941] ##PlatformValidate: Win64 VALID 10.0.22621.0
+[00:00:01.941] ##PlatformValidate: Mac INVALID 26.1.1
+[00:00:01.941] ##PlatformValidate: IOS INVALID 26.1.1
+[00:00:01.941] ##PlatformValidate: Android INVALID r27c
+[00:00:01.942] ##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+[00:00:01.943] ##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+[00:00:01.943] ##PlatformValidate: TVOS INVALID 26.1.1
+[00:00:01.943] ##PlatformValidate: VisionOS INVALID <UNKNOWN>
+[00:00:01.944] Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+[00:00:01.944] Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+[00:00:01.951] WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+[00:00:01.952] 
+[00:00:01.952] Timeline:
+[00:00:01.952] [  0.000]  +1.505 Main
+[00:00:01.952]    0.000          [  0.000]  +0.670 <unknown>
+[00:00:01.952]    0.671          [  0.670]  +0.340 Apply XmlConfig
+[00:00:01.953]    1.064          [  1.064]  +0.109 AddTelemetry
+[00:00:01.953]    1.266          [  1.266]  +0.238 RegisterPlatforms
+[00:00:01.953] [  1.515]  +0.004 TelemetryService.FlushEvents
+[00:00:01.953] [  1.521]
+[00:00:01.953] 
+[00:00:01.953] Result: Succeeded
+[00:00:01.953] Total execution time: 1.52 seconds
