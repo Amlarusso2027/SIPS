@@ -3204,3 +3204,1349 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.03-09.56.24:942][920]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
 [2026.12.03-09.56.24:952][920]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
 [2026.12.03-09.56.25:007][921]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.12.03-09.58.02:299][274]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1363.536133
+[2026.12.03-09.58.03:299][277]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-09.58.03:299][277]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1364.203003, Update Interval: 344.766998
+[2026.12.03-09.58.33:012][877]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' with subface index 0 in Game thread.
+[2026.12.03-09.58.33:012][877]LogSlate: Display: Took 0.007837 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' (160K) on Game thread.
+[2026.12.03-09.58.33:012][877]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' subface 0 in Game thread.
+[2026.12.03-09.58.33:012][877]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.03-09.58.40:020][104]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard'
+[2026.12.03-09.58.40:167][104]LogUObjectHash: Compacting FUObjectHashTables data took   1.86ms
+[2026.12.03-09.58.48:097][450]LogBlueprint: Warning: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Environment\Puzzles\Wiring\WBP_WiringBoard.uasset: [Compiler] Variable Difficulty is marked as 'Expose on Spawn' but not marked as 'Instance Editable'; please make it 'Instance Editable'
+[2026.12.03-09.59.00:520][983]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard'
+[2026.12.03-09.59.00:671][983]LogUObjectHash: Compacting FUObjectHashTables data took   1.79ms
+[2026.12.03-09.59.01:849][ 26]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-09.59.01:920][ 26]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-09.59.01:921][ 26]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-09.59.01:924][ 26]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-09.59.01:924][ 26]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-09.59.01:924][ 26]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-09.59.02:440][ 26]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-09.59.02:441][ 26]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard36CFEDED4385A0E5849FD3B9BB65872E.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-09.59.02:455][ 26]LogFileHelpers: InternalPromptForCheckoutAndSave took 605.587 ms (total: 6.10 sec)
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: Enabled validators:
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-09.59.02:528][ 26]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-09.59.02:530][ 26]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-09.59.02:530][ 26]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-09.59.02:530][ 26]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-09.59.07:545][ 95]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' with subface index 0 in Game thread.
+[2026.12.03-09.59.07:545][ 95]LogSlate: Display: Took 0.006705 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K) on Game thread.
+[2026.12.03-09.59.07:545][ 95]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' subface 0 in Game thread.
+[2026.12.03-09.59.07:545][ 95]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.03-09.59.08:822][110]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Environment/Puzzles/Wiring/BP_WiringStation.BP_WiringStation
+[2026.12.03-09.59.08:931][110]LogStreaming: Display: FlushAsyncLoading(605): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-09.59.25:241][615]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/BP_WiringStation.BP_WiringStation'
+[2026.12.03-09.59.25:393][615]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2026.12.03-09.59.49:932][156]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/BP_WiringStation.BP_WiringStation'
+[2026.12.03-09.59.50:044][156]LogUObjectHash: Compacting FUObjectHashTables data took   2.20ms
+[2026.12.03-09.59.51:179][199]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-09.59.51:266][199]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/BP_WiringStation
+[2026.12.03-09.59.51:266][199]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/BP_WiringStation] ([2] browsable assets)...
+[2026.12.03-09.59.51:410][199]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Environment/Puzzles/Wiring/BP_WiringStation.BP_WiringStation]
+[2026.12.03-09.59.51:410][199]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/BP_WiringStation]
+[2026.12.03-09.59.51:410][199]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/BP_WiringStation" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset" SILENT=true
+[2026.12.03-09.59.51:513][199]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/BP_WiringStation
+[2026.12.03-09.59.51:514][199]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/BP_WiringStation955A59F84E41A720F3B5E7A6D1FC0D75.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset'
+[2026.12.03-09.59.51:534][199]LogFileHelpers: InternalPromptForCheckoutAndSave took 354.456 ms (total: 6.45 sec)
+[2026.12.03-09.59.51:603][199]LogContentValidation: Enabled validators:
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-09.59.51:603][199]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-09.59.51:603][199]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-09.59.51:603][199]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-09.59.51:604][199]AssetCheck: /Game/Environment/Puzzles/Wiring/BP_WiringStation Validating asset
+[2026.12.03-09.59.51:604][199]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-09.59.51:604][199]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-09.59.52:940][258]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-09.59.53:052][258]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/BP_WiringStation
+[2026.12.03-09.59.53:052][258]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Environment/Puzzles/Wiring/BP_WiringStation] ([2] browsable assets)...
+[2026.12.03-09.59.53:052][258]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/BP_WiringStation]
+[2026.12.03-09.59.53:053][258]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/BP_WiringStation" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset" SILENT=true
+[2026.12.03-09.59.53:152][258]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/BP_WiringStation
+[2026.12.03-09.59.53:153][258]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/BP_WiringStation3E52E8EB4B27BE1D3D01BAADBF342CAC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset'
+[2026.12.03-09.59.53:167][258]LogFileHelpers: InternalPromptForCheckoutAndSave took 227.135 ms (total: 6.68 sec)
+[2026.12.03-09.59.53:250][258]LogContentValidation: Enabled validators:
+[2026.12.03-09.59.53:250][258]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-09.59.53:250][258]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-09.59.53:251][258]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-09.59.53:251][258]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-09.59.53:251][258]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-09.59.53:251][258]AssetCheck: /Game/Environment/Puzzles/Wiring/BP_WiringStation Validating asset
+[2026.12.03-09.59.53:251][258]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-09.59.53:251][258]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.00.23:952][988]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.00.24:033][988]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/BP_WiringStation
+[2026.12.03-10.00.24:033][988]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/BP_WiringStation] ([2] browsable assets)...
+[2026.12.03-10.00.24:194][988]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Environment/Puzzles/Wiring/BP_WiringStation.BP_WiringStation]
+[2026.12.03-10.00.24:194][988]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/BP_WiringStation]
+[2026.12.03-10.00.24:194][988]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/BP_WiringStation" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset" SILENT=true
+[2026.12.03-10.00.24:299][988]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/BP_WiringStation
+[2026.12.03-10.00.24:300][988]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/BP_WiringStationCDB52EDD474ED97614574398B66E2FF0.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset'
+[2026.12.03-10.00.24:312][988]LogFileHelpers: InternalPromptForCheckoutAndSave took 359.796 ms (total: 7.04 sec)
+[2026.12.03-10.00.24:383][988]LogContentValidation: Enabled validators:
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.00.24:384][988]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.00.24:384][988]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.00.24:384][988]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.00.24:384][988]AssetCheck: /Game/Environment/Puzzles/Wiring/BP_WiringStation Validating asset
+[2026.12.03-10.00.24:384][988]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.00.24:384][988]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.00.48:796][488]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard'
+[2026.12.03-10.00.48:959][488]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2026.12.03-10.01.20:370][539]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.01.20:483][539]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.01.20:484][539]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.01.20:486][539]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.01.20:486][539]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.01.20:486][539]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.01.21:017][539]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.01.21:018][539]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard8393D02A45B689E7754EAC8ABDCCD2AC.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.01.21:030][539]LogFileHelpers: InternalPromptForCheckoutAndSave took 660.118 ms (total: 7.70 sec)
+[2026.12.03-10.01.21:104][539]LogContentValidation: Enabled validators:
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.01.21:104][539]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.01.21:104][539]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.01.21:104][539]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.01.21:105][539]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.01.21:105][539]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.01.21:105][539]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.04.13:886][743]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1735.123779
+[2026.12.03-10.04.14:106][748]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-10.04.14:107][748]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1735.324829, Update Interval: 336.732086
+[2026.12.03-10.05.17:471][781]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.05.17:583][781]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.05.17:584][781]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.05.17:589][781]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.05.17:589][781]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.05.17:589][781]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.05.18:372][781]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.05.18:373][781]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard9C8F974447247F882514C0AE3A99A02B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.05.18:384][781]LogFileHelpers: InternalPromptForCheckoutAndSave took 913.291 ms (total: 8.61 sec)
+[2026.12.03-10.05.18:456][781]LogContentValidation: Enabled validators:
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.05.18:456][781]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.05.18:456][781]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.05.18:457][781]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.05.18:457][781]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.05.18:457][781]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.05.18:457][781]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.05.39:996][974]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-10.05.40:027][974]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-10.05.40:027][974]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/BP_WiringStation.BP_WiringStation'
+[2026.12.03-10.05.40:030][974]LogPlayLevel: [PlayLevel] Compiling BP_WiringStation before play...
+[2026.12.03-10.05.40:030][974]LogPlayLevel: [PlayLevel]   Compiling WBP_WiringBoard as a dependent...
+[2026.12.03-10.05.40:265][974]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2026.12.03-10.05.40:270][974]LogPlayLevel: PlayLevel: Blueprint regeneration took 242 ms (2 blueprints)
+[2026.12.03-10.05.40:270][974]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Bunker_Level_Alpha
+[2026.12.03-10.05.40:335][974]LogPlayLevel: PIE: StaticDuplicateObject took: (0.065666s)
+[2026.12.03-10.05.40:335][974]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Bunker_Level_Alpha.Bunker_Level_Alpha to /Game/Maps/UEDPIE_0_Bunker_Level_Alpha.Bunker_Level_Alpha (0.065726s)
+[2026.12.03-10.05.40:375][974]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.03-10.05.40:375][974]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_Level_Alpha
+[2026.12.03-10.05.40:379][974]LogPlayLevel: PIE: World Init took: (0.003077s)
+[2026.12.03-10.05.40:379][974]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-10.05.40:379][974]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-10.05.40:379][974]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-10.05.40:379][974]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-10.05.40:379][974]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-10.05.40:379][974]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-10.05.40:379][974]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-10.05.40:384][974]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (WH201A)'
+[2026.12.03-10.05.40:385][974]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Realtek(R) Audio)'
+[2026.12.03-10.05.40:386][974]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (WH201A)'
+[2026.12.03-10.05.40:387][974]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Realtek(R) Audio)'
+[2026.12.03-10.05.40:388][974]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (WH201A)'
+[2026.12.03-10.05.40:389][974]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Headset (WH201A)'
+[2026.12.03-10.05.40:394][974]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-10.05.40:394][974]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-10.05.40:394][974]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-10.05.40:395][974]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-10.05.40:398][974]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-10.05.40:399][974]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-10.05.40:399][974]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-10.05.40:399][974]LogAudioMixer: Display: Using Audio Hardware Device Headphones (WH201A)
+[2026.12.03-10.05.40:399][974]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-10.05.40:399][974]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-10.05.40:399][974]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-10.05.40:399][974]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.12.03-10.05.40:402][974]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.12.03-10.05.40:405][974]LogInit: FAudioDevice initialized with ID 7.
+[2026.12.03-10.05.40:405][974]LogAudio: Display: Audio Device (ID: 7) registered with world 'Bunker_Level_Alpha'.
+[2026.12.03-10.05.40:405][974]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.03-10.05.40:406][974]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.05.40:410][974]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.03-10.05.40:429][974]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Bunker_Level_Alpha.Bunker_Level_Alpha up for play (max tick rate 60) at 2026.12.03-05.05.40
+[2026.12.03-10.05.40:430][974]LogWorld: Bringing up level for play took: 0.019716
+[2026.12.03-10.05.40:433][974]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2026.12.03-10.05.40:434][974]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-10.05.40:440][974]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.03-10.05.40:440][974]PIE: Server logged in
+[2026.12.03-10.05.40:442][974]PIE: Play in editor total start time 0.425 seconds.
+[2026.12.03-10.05.43:499][987]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.05.45:134][999]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.05.51:213][ 33]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.06.10:664][669]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.06.20:668][  1]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: wiring malfunction in technical systems room
+[2026.12.03-10.06.21:424][ 26]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.21:424][ 26]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.21:424][ 26]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.03-10.06.21:424][ 26]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.27:469][230]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.27:469][230]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.27:469][230]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.27:833][242]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.27:833][242]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.27:833][242]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.27:833][242]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.28:615][269]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.28:615][269]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.28:615][269]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.28:840][276]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.28:840][276]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_2
+[2026.12.03-10.06.28:840][276]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.28:840][276]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_2
+[2026.12.03-10.06.28:840][276]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.28:840][276]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_2
+[2026.12.03-10.06.28:841][276]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.28:841][276]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.28:841][276]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.28:841][276]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.29:523][299]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.29:523][299]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.29:523][299]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.29:712][305]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.29:712][305]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.29:712][305]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.29:712][305]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.30:444][330]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.30:444][330]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.30:444][330]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.30:571][334]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.30:571][334]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.30:571][334]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.30:571][334]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.31:157][354]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.31:157][354]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.31:157][354]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_5
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_5
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_5
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_5
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_5
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.31:371][361]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_5
+[2026.12.03-10.06.31:373][361]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.31:373][361]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.31:373][361]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.31:373][361]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.31:927][380]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.31:927][380]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.31:927][380]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.32:117][386]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.32:117][386]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.32:117][386]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.32:117][386]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.32:615][403]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.32:615][403]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.32:615][403]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.32:859][411]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.32:859][411]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_7
+[2026.12.03-10.06.32:859][411]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.32:859][411]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_7
+[2026.12.03-10.06.32:859][411]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.32:859][411]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_7
+[2026.12.03-10.06.32:860][411]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.32:860][411]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.32:860][411]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.32:860][411]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.33:420][429]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.33:421][429]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.33:421][429]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.33:575][434]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.33:575][434]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_8
+[2026.12.03-10.06.33:575][434]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.33:575][434]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_8
+[2026.12.03-10.06.33:575][434]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.33:575][434]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_8
+[2026.12.03-10.06.33:577][434]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.33:577][434]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.33:577][434]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.33:577][434]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.34:075][451]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.34:075][451]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.34:075][451]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.34:292][458]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.34:293][458]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_9
+[2026.12.03-10.06.34:293][458]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.34:293][458]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_9
+[2026.12.03-10.06.34:293][458]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.34:293][458]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_9
+[2026.12.03-10.06.34:294][458]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.34:294][458]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.34:294][458]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.34:294][458]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.34:731][473]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.34:731][473]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.34:731][473]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.35:039][483]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_10
+[2026.12.03-10.06.35:040][483]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.35:040][483]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.35:040][483]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.35:041][483]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.35:576][501]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.35:576][501]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.35:576][501]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.35:669][504]LogBlueprintUserMessages: [BP_FoodSynthesizer_C_3] Error: food synthesizer malfunction
+[2026.12.03-10.06.35:735][506]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.35:735][506]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.35:735][506]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.35:735][506]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.36:204][522]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.36:204][522]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.36:204][522]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.36:455][530]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.36:455][530]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.36:455][530]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.36:455][530]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.36:952][547]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.36:952][547]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.36:952][547]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.37:110][552]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_13
+[2026.12.03-10.06.37:112][552]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.37:112][552]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.37:112][552]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.37:112][552]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.37:584][568]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.37:584][568]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.37:584][568]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.37:804][575]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.37:804][575]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.37:804][575]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.37:804][575]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.38:306][592]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.38:306][592]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.38:306][592]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.38:616][602]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.38:616][602]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_15
+[2026.12.03-10.06.38:616][602]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.38:616][602]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_15
+[2026.12.03-10.06.38:616][602]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.38:616][602]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_15
+[2026.12.03-10.06.38:617][602]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.38:617][602]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.38:617][602]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.38:617][602]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.39:177][621]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.39:177][621]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.39:177][621]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.39:335][626]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.39:335][626]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_16
+[2026.12.03-10.06.39:335][626]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.39:335][626]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_16
+[2026.12.03-10.06.39:335][626]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.06.39:335][626]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_5.WBP_WiringBoard_C_16
+[2026.12.03-10.06.39:337][626]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.06.39:337][626]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.06.39:337][626]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.06.39:337][626]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.06.40:520][666]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.06.40:520][666]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.06.40:520][666]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.06.40:674][671]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.06.40:675][671]LogBlueprintUserMessages: [BP_WiringStation_C_5] Warning: power fluctuations compromising bunker systems
+[2026.12.03-10.06.42:091][717]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.06.42:091][717]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Bunker_Level_Alpha
+[2026.12.03-10.06.42:091][717]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-10.06.42:093][717]LogWorld: UWorld::CleanupWorld for Bunker_Level_Alpha, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.06.42:097][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.06.42:123][717]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-10.06.42:133][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.06.42:190][717]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.06.42:193][717]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.03-10.06.42:193][717]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=7, StreamState=4
+[2026.12.03-10.06.42:202][717]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-10.06.42:222][717]LogUObjectHash: Compacting FUObjectHashTables data took   1.97ms
+[2026.12.03-10.06.42:278][718]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.12.03-10.07.35:248][253]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.07.35:353][253]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.07.35:354][253]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.07.35:357][253]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.07.35:357][253]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.07.35:357][253]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.07.36:114][253]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.07.36:116][253]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoardFD7A5B0F440190BFF66048A5DBBBA431.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.07.36:126][253]LogFileHelpers: InternalPromptForCheckoutAndSave took 878.261 ms (total: 9.49 sec)
+[2026.12.03-10.07.36:199][253]LogContentValidation: Enabled validators:
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.07.36:200][253]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.07.36:200][253]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.07.36:200][253]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.07.36:201][253]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.07.36:201][253]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.07.36:201][253]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.10.44:863][492]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2126.098389
+[2026.12.03-10.10.45:009][498]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-10.10.45:009][498]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2126.219482, Update Interval: 324.351929
+[2026.12.03-10.13.48:522][310]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.13.48:616][310]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.13.48:617][310]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.13.48:620][310]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.13.48:620][310]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.13.48:620][310]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.13.49:388][310]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.13.49:389][310]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard1299B3DD491A82D8C16B0EBB9537AE17.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.13.49:400][310]LogFileHelpers: InternalPromptForCheckoutAndSave took 878.250 ms (total: 10.3 sec)
+[2026.12.03-10.13.49:469][310]LogContentValidation: Enabled validators:
+[2026.12.03-10.13.49:469][310]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.13.49:469][310]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.13.49:469][310]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.13.49:469][310]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.13.49:469][310]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.13.49:470][310]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.13.49:470][310]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.13.49:470][310]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.13.49:470][310]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.13.49:470][310]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.13.49:470][310]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.13.49:471][310]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.13.49:471][310]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.13.49:471][310]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.14.37:536][490]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.14.37:630][490]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.14.37:631][490]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.14.37:634][490]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.14.37:634][490]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.14.37:634][490]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.14.38:190][490]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.14.38:191][490]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard88C11CCC473BEF9716F38D960DA97F6B.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.14.38:202][490]LogFileHelpers: InternalPromptForCheckoutAndSave took 666.815 ms (total: 11.0 sec)
+[2026.12.03-10.14.38:275][490]LogContentValidation: Enabled validators:
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.14.38:275][490]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.14.38:275][490]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.14.38:275][490]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.14.38:277][490]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.14.38:277][490]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.14.38:277][490]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.16.41:027][723]LogAssetEditorSubsystem: Opening Asset editor for WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WireCell.WBP_WireCell
+[2026.12.03-10.16.56:091][146]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2497.315186
+[2026.12.03-10.16.57:092][149]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-10.16.57:092][149]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2497.982178, Update Interval: 346.847137
+[2026.12.03-10.17.07:571][341]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.17.07:676][341]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.17.07:678][341]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.17.07:681][341]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.17.07:681][341]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.17.07:681][341]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.17.08:238][341]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.17.08:239][341]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard72943F0C43F9ED3CFAD0F4A2217D5217.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.17.08:253][341]LogFileHelpers: InternalPromptForCheckoutAndSave took 682.175 ms (total: 11.7 sec)
+[2026.12.03-10.17.08:320][341]LogContentValidation: Enabled validators:
+[2026.12.03-10.17.08:320][341]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.17.08:320][341]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.17.08:321][341]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.17.08:321][341]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.17.08:321][341]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.17.08:322][341]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.17.08:322][341]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.17.08:322][341]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.18.44:155][618]LogUObjectHash: Compacting FUObjectHashTables data took   1.66ms
+[2026.12.03-10.18.44:159][618]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Maps/Bunker_Level_Alpha' took 0.089
+[2026.12.03-10.18.44:159][618]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.18.44:165][618]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.18.44:165][618]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.18.44:922][618]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Environment/Puzzles/Wiring/WBP_WiringBoard_Auto2
+[2026.12.03-10.18.44:922][618]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard_Auto29B3542AA4F92DAF71DE06BBBB3C58084.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Autosaves/Game/Environment/Puzzles/Wiring/WBP_WiringBoard_Auto2.uasset'
+[2026.12.03-10.18.44:924][618]LogFileHelpers: Auto-saving content packages took 0.765
+[2026.12.03-10.20.52:438][688]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.20.52:534][688]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.20.52:534][688]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard] ([2] browsable assets)...
+[2026.12.03-10.20.52:537][688]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard]
+[2026.12.03-10.20.52:537][688]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/WBP_WiringBoard]
+[2026.12.03-10.20.52:537][688]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/WBP_WiringBoard" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset" SILENT=true
+[2026.12.03-10.20.53:268][688]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard
+[2026.12.03-10.20.53:269][688]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/WBP_WiringBoard35E03BAA40EA4409328648AC6A74C6C5.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset'
+[2026.12.03-10.20.53:280][688]LogFileHelpers: InternalPromptForCheckoutAndSave took 841.638 ms (total: 12.5 sec)
+[2026.12.03-10.20.53:355][688]LogContentValidation: Enabled validators:
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.20.53:355][688]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.20.53:355][688]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.20.53:355][688]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.20.53:357][688]AssetCheck: /Game/Environment/Puzzles/Wiring/WBP_WiringBoard Validating asset
+[2026.12.03-10.20.53:357][688]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.20.53:357][688]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.20.59:556][789]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/Environment/Puzzles/Wiring/M_WirePiece.M_WirePiece
+[2026.12.03-10.20.59:588][789]LogStreaming: Display: FlushAsyncLoading(607): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-10.21.53:773][822]LogMaterialEditor: Applying material M_WirePiece
+[2026.12.03-10.21.54:214][822]LogUObjectHash: Compacting FUObjectHashTables data took   1.91ms
+[2026.12.03-10.21.54:331][822]LogUObjectHash: Compacting FUObjectHashTables data took   1.74ms
+[2026.12.03-10.21.55:246][861]LogMaterialEditor: Saving and Compiling material M_WirePiece
+[2026.12.03-10.21.55:249][861]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.21.55:372][861]LogFileHelpers: Saving Package: /Game/Environment/Puzzles/Wiring/M_WirePiece
+[2026.12.03-10.21.55:372][861]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Environment/Puzzles/Wiring/M_WirePiece] ([1] browsable assets)...
+[2026.12.03-10.21.56:603][861]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Environment/Puzzles/Wiring/M_WirePiece.M_WirePiece]
+[2026.12.03-10.21.56:603][861]OBJ SavePackage: Finished generating thumbnails for package [/Game/Environment/Puzzles/Wiring/M_WirePiece]
+[2026.12.03-10.21.56:603][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Environment/Puzzles/Wiring/M_WirePiece" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/M_WirePiece.uasset" SILENT=true
+[2026.12.03-10.21.56:648][861]LogSavePackage: Moving output files for package: /Game/Environment/Puzzles/Wiring/M_WirePiece
+[2026.12.03-10.21.56:649][861]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/M_WirePiece06EA50D045CF0F5D832018BC0C3E3463.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/M_WirePiece.uasset'
+[2026.12.03-10.21.56:660][861]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.41 sec (total: 13.9 sec)
+[2026.12.03-10.21.56:732][861]LogContentValidation: Enabled validators:
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.21.56:732][861]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.21.56:732][861]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.21.56:732][861]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.21.56:732][861]AssetCheck: /Game/Environment/Puzzles/Wiring/M_WirePiece Validating asset
+[2026.12.03-10.21.56:732][861]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.21.56:732][861]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.21.59:272][968]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-10.21.59:294][968]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-10.21.59:294][968]LogBlueprint: Compiling Blueprint '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard'
+[2026.12.03-10.21.59:308][968]LogPlayLevel: [PlayLevel] Compiling WBP_WiringBoard before play...
+[2026.12.03-10.21.59:561][968]LogUObjectHash: Compacting FUObjectHashTables data took   1.83ms
+[2026.12.03-10.21.59:566][968]LogPlayLevel: PlayLevel: Blueprint regeneration took 272 ms (1 blueprints)
+[2026.12.03-10.21.59:566][968]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Bunker_Level_Alpha
+[2026.12.03-10.21.59:643][968]LogPlayLevel: PIE: StaticDuplicateObject took: (0.076311s)
+[2026.12.03-10.21.59:643][968]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Bunker_Level_Alpha.Bunker_Level_Alpha to /Game/Maps/UEDPIE_0_Bunker_Level_Alpha.Bunker_Level_Alpha (0.076399s)
+[2026.12.03-10.21.59:687][968]LogUObjectHash: Compacting FUObjectHashTables data took   1.88ms
+[2026.12.03-10.21.59:688][968]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_Level_Alpha
+[2026.12.03-10.21.59:691][968]LogPlayLevel: PIE: World Init took: (0.003031s)
+[2026.12.03-10.21.59:691][968]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-10.21.59:691][968]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-10.21.59:691][968]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-10.21.59:691][968]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-10.21.59:691][968]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-10.21.59:691][968]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-10.21.59:692][968]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-10.21.59:700][968]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (WH201A)'
+[2026.12.03-10.21.59:700][968]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Realtek(R) Audio)'
+[2026.12.03-10.21.59:701][968]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (WH201A)'
+[2026.12.03-10.21.59:702][968]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Realtek(R) Audio)'
+[2026.12.03-10.21.59:703][968]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (WH201A)'
+[2026.12.03-10.21.59:704][968]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Headset (WH201A)'
+[2026.12.03-10.21.59:710][968]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-10.21.59:710][968]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-10.21.59:710][968]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-10.21.59:711][968]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-10.21.59:722][968]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-10.21.59:722][968]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-10.21.59:722][968]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-10.21.59:722][968]LogAudioMixer: Display: Using Audio Hardware Device Headphones (WH201A)
+[2026.12.03-10.21.59:722][968]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-10.21.59:722][968]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-10.21.59:722][968]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-10.21.59:723][968]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.12.03-10.21.59:726][968]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.12.03-10.21.59:729][968]LogInit: FAudioDevice initialized with ID 8.
+[2026.12.03-10.21.59:729][968]LogAudio: Display: Audio Device (ID: 8) registered with world 'Bunker_Level_Alpha'.
+[2026.12.03-10.21.59:730][968]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.03-10.21.59:730][968]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.21.59:734][968]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.03-10.21.59:754][968]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Bunker_Level_Alpha.Bunker_Level_Alpha up for play (max tick rate 60) at 2026.12.03-05.21.59
+[2026.12.03-10.21.59:757][968]LogWorld: Bringing up level for play took: 0.022953
+[2026.12.03-10.21.59:761][968]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.12.03-10.21.59:761][968]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-10.21.59:766][968]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.03-10.21.59:766][968]PIE: Server logged in
+[2026.12.03-10.21.59:769][968]PIE: Play in editor total start time 0.478 seconds.
+[2026.12.03-10.22.04:008][995]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.22.31:902][733]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.22.41:874][ 17]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: wiring malfunction in technical systems room
+[2026.12.03-10.22.44:559][ 94]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.22.44:559][ 94]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.22.44:559][ 94]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.03-10.22.44:559][ 94]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.22.51:207][288]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.22.51:207][288]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.22.51:207][288]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.22.51:663][301]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.22.51:663][301]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.22.51:663][301]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.22.51:663][301]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.22.54:795][393]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.22.54:795][393]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.22.54:795][393]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_2
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_2
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_2
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg: Attempted to access index 26 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_2
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg: Attempted to access index 26 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_2
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg: Attempted to access index 26 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.22.55:282][407]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_2
+[2026.12.03-10.22.55:284][407]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.22.55:284][407]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.22.55:284][407]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.22.55:284][407]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.22.56:914][455]LogBlueprintUserMessages: [BP_FoodSynthesizer_C_3] Error: food synthesizer malfunction
+[2026.12.03-10.22.57:109][461]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.22.57:109][461]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.22.57:109][461]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.22.57:616][475]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.22.57:616][475]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.22.57:616][475]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.22.57:616][475]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.23.01:875][601]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.23.01:876][601]LogBlueprintUserMessages: [BP_WiringStation_C_5] Warning: power fluctuations compromising bunker systems
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:597][771]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.07:598][771]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:353][ 31]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:353][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:353][ 31]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:353][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:353][ 31]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.16:354][ 31]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.18:302][ 88]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_3
+[2026.12.03-10.23.19:415][121]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.23.19:415][121]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.23.19:415][121]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.23.20:047][139]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.23.20:047][139]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.23.20:047][139]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.23.20:047][139]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.23.21:881][193]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: wiring malfunction in technical systems room
+[2026.12.03-10.23.23:730][247]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.23:730][247]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.23:730][247]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.23:730][247]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.23:730][247]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.23:730][247]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.25:329][294]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.25:329][294]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.25:329][294]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.25:329][294]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.25:329][294]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.25:329][294]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.25:798][308]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.25:798][308]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.25:798][308]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.25:798][308]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.25:798][308]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.25:798][308]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.26:102][317]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.26:883][340]LogBlueprintUserMessages: [BP_FoodSynthesizer_C_3] Error: food synthesizer malfunction
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.27:013][344]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.28:922][401]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:846][487]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index -4 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index -3 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 28 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg: Attempted to access index 29 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.23.31:847][487]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_6.WBP_WiringBoard_C_4
+[2026.12.03-10.23.31:849][487]LogBlueprintUserMessages: [BP_WiringStation_C_5] Life support restored!
+[2026.12.03-10.23.31:884][488]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.23.32:335][501]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.23.32:335][501]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.23.32:335][501]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.23.39:487][708]LogShaderCompilers: Display: ================================================
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Total job queries 281, among them cache hits 68 (24.20%), DDC hits 176 (62.63%), Duplicates 21 (7.47%)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Tracking 190 distinct input hashes that result in 116 distinct outputs (61.05%)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: RAM used: 951.66 KiB of 819.20 MiB budget. Usage: 0.11%
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Shaders Compiled: 24
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Jobs assigned 24, completed 24 (100%)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Average time worker was idle: 13.75 s
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Time job spent in pending queue: average 0.07 s, longest 0.34 s
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Job execution time: average 0.84 s, max 2.36 s
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Job life time (pending + execution): average 0.91 s, max 2.43
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Shader code size: total 143.406 KiB, numShaders 24, average 5.975 KiB, min 4.125 KiB, max 14.199 KiB
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 6.26 s
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Jobs were issued in 24 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Average processing rate: 3.84 jobs/sec
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Total thread time: 7.725 s
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Total thread preprocess time: 8.794 s
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Percentage time preprocessing: 113.83%
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Effective parallelization: 1.23 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.154319
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    1 times, average 1.00 sec, max 1.00 sec, min 1.00 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    2 times, average 0.45 sec, max 0.46 sec, min 0.43 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy (compiled    1 times, average 0.42 sec, max 0.42 sec, min 0.42 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                        FLumenTranslucencyRadianceCacheMarkPS (compiled    1 times, average 0.38 sec, max 0.38 sec, min 0.38 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                  TSlateMaterialShaderVSfalse (compiled    6 times, average 0.33 sec, max 0.42 sec, min 0.25 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                  TSlateMaterialShaderVSfalse - 25.67% of total time (compiled    6 times, average 0.33 sec, max 0.42 sec, min 0.25 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                TSlateMaterialShaderPSDefault - 16.68% of total time (compiled    6 times, average 0.21 sec, max 0.28 sec, min 0.16 sec)
+[2026.12.03-10.23.39:488][708]LogShaderCompilers: Display:                                             FDebugViewModePS - 12.90% of total time (compiled    1 times, average 1.00 sec, max 1.00 sec, min 1.00 sec)
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.57% of total time (compiled    2 times, average 0.45 sec, max 0.46 sec, min 0.43 sec)
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 5.43% of total time (compiled    1 times, average 0.42 sec, max 0.42 sec, min 0.42 sec)
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: === Material stats ===
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: Materials Translated:    193
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: Material Total Translate Time: 0.27 s
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: Material Translation Only: 0.13 s (48%)
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: Material Cache Hits: 17 (9%)
+[2026.12.03-10.23.39:489][708]LogShaderCompilers: Display: ================================================
+[2026.12.03-10.23.40:049][723]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.23.40:049][723]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Bunker_Level_Alpha
+[2026.12.03-10.23.40:049][723]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-10.23.40:051][723]LogWorld: UWorld::CleanupWorld for Bunker_Level_Alpha, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.23.40:055][723]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.23.40:077][723]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-10.23.40:085][723]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.23.40:155][723]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.23.40:157][723]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.03-10.23.40:159][723]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=8, StreamState=4
+[2026.12.03-10.23.40:168][723]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-10.23.40:182][723]LogUObjectHash: Compacting FUObjectHashTables data took   2.74ms
+[2026.12.03-10.23.40:242][724]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.12.03-10.23.43:127][740]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2904.349609
+[2026.12.03-10.23.44:127][743]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-10.23.44:127][743]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2905.017090, Update Interval: 339.284637
+[2026.12.03-10.23.57:861][ 95]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.23.57:975][ 95]LogFileHelpers: Saving Map: /Game/Maps/Bunker_Level_Alpha
+[2026.12.03-10.23.57:976][ 95]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/Bunker_Level_Alpha] ([2] browsable assets)...
+[2026.12.03-10.23.57:976][ 95]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/Bunker_Level_Alpha]
+[2026.12.03-10.23.57:976][ 95]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/Bunker_Level_Alpha" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.12.03-10.23.58:079][ 95]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2026.12.03-10.23.59:304][ 95]LogSavePackage: Moving output files for package: /Game/Maps/Bunker_Level_Alpha
+[2026.12.03-10.23.59:305][ 95]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Bunker_Level_Alpha51DA237245D81AADED686CB5C43EB87F.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap'
+[2026.12.03-10.23.59:371][ 95]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.50 sec (total: 15.4 sec)
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: Enabled validators:
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.23.59:441][ 95]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.23.59:442][ 95]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.23.59:442][ 95]AssetCheck: /Game/Maps/Bunker_Level_Alpha Validating asset
+[2026.12.03-10.23.59:442][ 95]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.23.59:442][ 95]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.24.01:055][169]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-10.24.01:090][169]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-10.24.01:090][169]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-10.24.01:090][169]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_Bunker_Level_Alpha
+[2026.12.03-10.24.01:164][169]LogPlayLevel: PIE: StaticDuplicateObject took: (0.074118s)
+[2026.12.03-10.24.01:164][169]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/Bunker_Level_Alpha.Bunker_Level_Alpha to /Game/Maps/UEDPIE_0_Bunker_Level_Alpha.Bunker_Level_Alpha (0.074177s)
+[2026.12.03-10.24.01:207][169]LogUObjectHash: Compacting FUObjectHashTables data took   1.93ms
+[2026.12.03-10.24.01:209][169]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_Level_Alpha
+[2026.12.03-10.24.01:212][169]LogPlayLevel: PIE: World Init took: (0.003176s)
+[2026.12.03-10.24.01:212][169]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-10.24.01:212][169]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-10.24.01:212][169]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-10.24.01:212][169]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-10.24.01:212][169]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-10.24.01:212][169]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-10.24.01:213][169]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-10.24.01:218][169]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (WH201A)'
+[2026.12.03-10.24.01:219][169]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Realtek(R) Audio)'
+[2026.12.03-10.24.01:220][169]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (WH201A)'
+[2026.12.03-10.24.01:221][169]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Realtek(R) Audio)'
+[2026.12.03-10.24.01:222][169]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (WH201A)'
+[2026.12.03-10.24.01:223][169]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Headset (WH201A)'
+[2026.12.03-10.24.01:228][169]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-10.24.01:228][169]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-10.24.01:229][169]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-10.24.01:233][169]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-10.24.01:233][169]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-10.24.01:233][169]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-10.24.01:233][169]LogAudioMixer: Display: Using Audio Hardware Device Headphones (WH201A)
+[2026.12.03-10.24.01:233][169]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-10.24.01:233][169]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-10.24.01:233][169]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-10.24.01:234][169]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2026.12.03-10.24.01:237][169]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2026.12.03-10.24.01:238][169]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-10.24.01:240][169]LogInit: FAudioDevice initialized with ID 9.
+[2026.12.03-10.24.01:240][169]LogAudio: Display: Audio Device (ID: 9) registered with world 'Bunker_Level_Alpha'.
+[2026.12.03-10.24.01:240][169]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.03-10.24.01:240][169]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.24.01:244][169]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.03-10.24.01:264][169]LogWorld: Bringing World /Game/Maps/UEDPIE_0_Bunker_Level_Alpha.Bunker_Level_Alpha up for play (max tick rate 60) at 2026.12.03-05.24.01
+[2026.12.03-10.24.01:265][169]LogWorld: Bringing up level for play took: 0.020240
+[2026.12.03-10.24.01:269][169]LogOnline: OSS: Created online subsystem instance for: :Context_15
+[2026.12.03-10.24.01:270][169]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-10.24.01:275][169]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.03-10.24.01:275][169]PIE: Server logged in
+[2026.12.03-10.24.01:277][169]PIE: Play in editor total start time 0.191 seconds.
+[2026.12.03-10.24.03:942][191]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.24.06:095][213]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.24.08:381][234]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.24.08:731][238]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.24.10:475][262]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-10.24.31:378][750]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.24.41:369][ 21]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: wiring malfunction in technical systems room
+[2026.12.03-10.24.41:924][ 36]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.41:924][ 36]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_0
+[2026.12.03-10.24.41:924][ 36]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.41:924][ 36]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_0
+[2026.12.03-10.24.41:924][ 36]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.41:924][ 36]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_0
+[2026.12.03-10.24.41:925][ 36]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.24.41:925][ 36]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.24.41:925][ 36]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.03-10.24.41:925][ 36]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.24.50:009][161]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.24.50:009][161]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.24.50:009][161]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_1
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_1
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_1
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_1
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_1
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.50:361][170]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_1
+[2026.12.03-10.24.50:363][170]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.24.50:363][170]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.24.50:363][170]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.24.50:363][170]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.24.51:982][214]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.24.51:983][214]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.24.51:983][214]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.24.52:240][221]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.24.52:240][221]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.24.52:240][221]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.24.52:240][221]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.24.54:010][271]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.24.54:010][271]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.24.54:010][271]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.24.54:126][274]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.24.54:126][274]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.24.54:126][274]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.24.54:126][274]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.24.56:012][327]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.24.56:012][327]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.24.56:012][327]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.24.56:129][330]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.56:129][330]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_4
+[2026.12.03-10.24.56:129][330]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.56:129][330]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_4
+[2026.12.03-10.24.56:129][330]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.56:129][330]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_4
+[2026.12.03-10.24.56:131][330]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.24.56:131][330]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.24.56:131][330]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.24.56:131][330]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.24.56:413][338]LogBlueprintUserMessages: [BP_FoodSynthesizer_C_3] Error: food synthesizer malfunction
+[2026.12.03-10.24.57:912][380]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.24.57:912][380]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.24.57:913][380]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.24.58:061][384]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.58:061][384]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_5
+[2026.12.03-10.24.58:061][384]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.58:061][384]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_5
+[2026.12.03-10.24.58:061][384]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.24.58:061][384]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_5
+[2026.12.03-10.24.58:063][384]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.24.58:063][384]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.24.58:063][384]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.24.58:063][384]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.24.59:961][438]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.24.59:961][438]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.24.59:961][438]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.00:076][441]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.00:076][441]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.00:076][441]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.00:076][441]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.01:152][472]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.01:153][472]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.01:153][472]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.01:304][476]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.01:304][476]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_7
+[2026.12.03-10.25.01:304][476]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.01:304][476]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_7
+[2026.12.03-10.25.01:304][476]LogScript: Warning: Script Msg: Attempted to access index 25 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.01:304][476]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_7
+[2026.12.03-10.25.01:305][476]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.01:305][476]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.01:305][476]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.01:305][476]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.01:380][478]LogBlueprintUserMessages: [Bunker_Level_Alpha_C_1] System failure: food synthesizer requires recalibration
+[2026.12.03-10.25.01:380][478]LogBlueprintUserMessages: [BP_WiringStation_C_5] Warning: power fluctuations compromising bunker systems
+[2026.12.03-10.25.02:793][517]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.02:793][517]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.02:793][517]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.02:993][522]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.02:994][522]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.02:994][522]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.02:994][522]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.03:758][544]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.03:759][544]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.03:759][544]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_9
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_9
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_9
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_9
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_9
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.03:875][547]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_9
+[2026.12.03-10.25.03:877][547]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.03:877][547]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.03:877][547]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.03:877][547]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.05:008][579]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.05:008][579]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.05:008][579]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.05:122][582]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.05:123][582]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.05:123][582]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.05:123][582]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.06:221][613]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.06:221][613]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.06:221][613]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.06:339][616]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.06:339][616]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.06:339][616]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.06:339][616]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.08:362][673]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.08:362][673]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.08:362][673]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_12
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_12
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_12
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_12
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_12
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.08:508][677]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_12
+[2026.12.03-10.25.08:509][677]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.08:509][677]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.08:510][677]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.08:510][677]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.12:608][793]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.12:608][793]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.12:608][793]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_13
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_13
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg: Attempted to access index -5 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_13
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellPowered' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_13
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellRots' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_13
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg: Attempted to access index -1 from array 'CellTypes' of length 25 in '/Game/Environment/Puzzles/Wiring/WBP_WiringBoard.WBP_WiringBoard_C'!
+[2026.12.03-10.25.12:727][796]LogScript: Warning: Script Msg called by: WBP_WiringBoard_C /Engine/Transient.UnrealEdEngine_0:GameInstance_7.WBP_WiringBoard_C_13
+[2026.12.03-10.25.12:728][796]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.12:728][796]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.12:728][796]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.12:728][796]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.13:670][823]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.13:670][823]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.13:670][823]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.13:784][826]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.13:784][826]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.13:784][826]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.13:784][826]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.14:883][857]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.14:883][857]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.14:883][857]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.14:963][859]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.03-10.25.14:963][859]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-10.25.14:963][859]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-10.25.14:963][859]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.03-10.25.17:105][919]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.03-10.25.17:106][919]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.03-10.25.17:106][919]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.03-10.25.18:760][962]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.25.18:760][962]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_Bunker_Level_Alpha
+[2026.12.03-10.25.18:760][962]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-10.25.18:763][962]LogWorld: UWorld::CleanupWorld for Bunker_Level_Alpha, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.25.18:766][962]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.25.18:790][962]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-10.25.18:802][962]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.25.18:869][962]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-10.25.18:870][962]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.03-10.25.18:871][962]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=9, StreamState=4
+[2026.12.03-10.25.18:881][962]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-10.25.18:898][962]LogUObjectHash: Compacting FUObjectHashTables data took   1.87ms
+[2026.12.03-10.25.18:977][963]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2026.12.03-10.25.28:668][132]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.25.28:781][132]LogFileHelpers: Saving Map: /Game/Maps/Bunker_Level_Alpha
+[2026.12.03-10.25.28:782][132]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/Bunker_Level_Alpha] ([2] browsable assets)...
+[2026.12.03-10.25.28:782][132]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/Bunker_Level_Alpha]
+[2026.12.03-10.25.28:782][132]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/Bunker_Level_Alpha" FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.12.03-10.25.28:877][132]LogUObjectHash: Compacting FUObjectHashTables data took   1.87ms
+[2026.12.03-10.25.30:070][132]LogSavePackage: Moving output files for package: /Game/Maps/Bunker_Level_Alpha
+[2026.12.03-10.25.30:072][132]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Bunker_Level_AlphaF037C3F0448EF5A4E3B589BA2426987E.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap'
+[2026.12.03-10.25.30:125][132]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.45 sec (total: 16.9 sec)
+[2026.12.03-10.25.30:196][132]LogContentValidation: Enabled validators:
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.25.30:196][132]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.25.30:196][132]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.25.30:196][132]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.25.30:197][132]AssetCheck: /Game/Maps/Bunker_Level_Alpha Validating asset
+[2026.12.03-10.25.30:197][132]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
