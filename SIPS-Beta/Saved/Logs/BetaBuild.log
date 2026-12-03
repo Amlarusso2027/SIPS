@@ -4550,3 +4550,482 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
 [2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.03-10.25.30:197][132]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.26.34:017][ 53]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Environment/Puzzles/Wiring/BPI_wiring_enable.BPI_wiring_enable
+[2026.12.03-10.26.37:023][162]LogWorld: UWorld::CleanupWorld for World_34, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.26.37:023][162]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.26.37:150][162]LogUObjectHash: Compacting FUObjectHashTables data took   1.92ms
+[2026.12.03-10.27.20:915][877]LogUObjectHash: Compacting FUObjectHashTables data took   1.85ms
+[2026.12.03-10.27.20:922][877]LogStreaming: Display: FlushAsyncLoading(613): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-10.27.21:990][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.27.21:990][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.27.21:991][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.21:991][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.21:991][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.21:991][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.27.21:991][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.21:992][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.21:992][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.21:992][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.27.22:152][877]LogStaticMesh: Display: Building static mesh table_for_bedrooms (Required Memory Estimate: 0.05153 MB)...
+[2026.12.03-10.27.22:152][877]LogStaticMesh: Display: Building static mesh Old_Computer_V3 (Required Memory Estimate: 0.450865 MB)...
+[2026.12.03-10.27.22:216][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bathroomstuff/bunk_floor_texture_bath.bunk_floor_texture_bath (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.22:218][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bathroomstuff/wall_bath_.wall_bath_ (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.22:222][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bathroomstuff/walldoortexture_bath.walldoortexture_bath (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.22:294][877]LogStaticMesh: Adjacency [0.00s], tris: 26, UVs 1
+[2026.12.03-10.27.22:294][877]LogStaticMesh: Adjacency [0.00s], tris: 280, UVs 1
+[2026.12.03-10.27.22:294][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.03-10.27.22:295][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:295][877]LogStaticMesh: Reduce [0.00s]
+[2026.12.03-10.27.22:296][877]LogStaticMesh: Fallback [0.00s], num tris: 26
+[2026.12.03-10.27.22:297][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:297][877]LogStaticMesh:   Input: 1 Clusters, 26 Triangles and 52 Vertices
+[2026.12.03-10.27.22:297][877]LogStaticMesh:   Output without splits: 1 Clusters, 26 Triangles and 52 Vertices
+[2026.12.03-10.27.22:297][877]LogStaticMesh:   Output with splits: 1 Clusters, 26 Triangles and 52 Vertices
+[2026.12.03-10.27.22:297][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 1, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:298][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:298][877]LogStaticMesh:   Root: GPU size: 728 bytes. 1 Pages. 728.000 bytes per page (2.222% utilization).
+[2026.12.03-10.27.22:298][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:298][877]LogStaticMesh:   Page data disk size: 928 bytes. Fixup data size: 56 bytes.
+[2026.12.03-10.27.22:298][877]LogStaticMesh:   Total GPU size: 728 bytes, Total disk size: 984 bytes.
+[2026.12.03-10.27.22:298][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:300][877]LogStaticMesh: Clustering [0.01s]. Ratio: 1.333333
+[2026.12.03-10.27.22:300][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:304][877]LogStaticMesh: NaniteBuild [0.13s]
+[2026.12.03-10.27.22:314][877]LogStaticMesh: Built static mesh [0.17s] /Game/Maps/beta_bunker_migrate/bedroomscontent/table_for_bedrooms.table_for_bedrooms
+[2026.12.03-10.27.22:321][877]LogStaticMesh: Reduce [0.02s]
+[2026.12.03-10.27.22:330][877]LogStaticMesh: Fallback [0.01s], num tris: 256
+[2026.12.03-10.27.22:332][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:332][877]LogStaticMesh:   Input: 7 Clusters, 658 Triangles and 1164 Vertices
+[2026.12.03-10.27.22:332][877]LogStaticMesh:   Output without splits: 7 Clusters, 658 Triangles and 1164 Vertices
+[2026.12.03-10.27.22:332][877]LogStaticMesh:   Output with splits: 7 Clusters, 658 Triangles and 1164 Vertices
+[2026.12.03-10.27.22:332][877]LogStaticMesh: Material Stats - Unique Materials: 2, Fast Path Clusters: 7, Slow Path Clusters: 0, 1 Material: 4, 2 Materials: 3, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:333][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:333][877]LogStaticMesh:   Root: GPU size: 13432 bytes. 1 Pages. 13432.000 bytes per page (40.991% utilization).
+[2026.12.03-10.27.22:333][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:333][877]LogStaticMesh:   Page data disk size: 10280 bytes. Fixup data size: 120 bytes.
+[2026.12.03-10.27.22:333][877]LogStaticMesh:   Total GPU size: 13432 bytes, Total disk size: 10400 bytes.
+[2026.12.03-10.27.22:333][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:334][877]LogStaticMesh: NaniteBuild [0.16s]
+[2026.12.03-10.27.22:341][877]LogStaticMesh: Built static mesh [0.19s] /Game/Maps/beta_bunker_migrate/bedroomscontent/low-poly-80s-computer-v3/source/Old_Computer_V3.Old_Computer_V3
+[2026.12.03-10.27.22:414][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/bedroom_chair_copy.bedroom_chair_copy (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.22:647][877]LogStaticMesh: Display: Building static mesh bedroom_lamp (Required Memory Estimate: 0.598465 MB)...
+[2026.12.03-10.27.22:648][877]LogStaticMesh: Display: Building static mesh bedroom_chair (Required Memory Estimate: 0.08145 MB)...
+[2026.12.03-10.27.22:649][877]LogStaticMesh: Display: Building static mesh poster (Required Memory Estimate: 0.011923 MB)...
+[2026.12.03-10.27.22:650][877]LogStaticMesh: Adjacency [0.00s], tris: 2, UVs 1
+[2026.12.03-10.27.22:650][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.03-10.27.22:650][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:650][877]LogStaticMesh: Reduce [0.00s]
+[2026.12.03-10.27.22:650][877]LogStaticMesh: Fallback [0.00s], num tris: 2
+[2026.12.03-10.27.22:650][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Input: 1 Clusters, 2 Triangles and 4 Vertices
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Output without splits: 1 Clusters, 2 Triangles and 4 Vertices
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Output with splits: 1 Clusters, 2 Triangles and 4 Vertices
+[2026.12.03-10.27.22:650][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 1, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:650][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Root: GPU size: 200 bytes. 1 Pages. 200.000 bytes per page (0.610% utilization).
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Page data disk size: 352 bytes. Fixup data size: 56 bytes.
+[2026.12.03-10.27.22:650][877]LogStaticMesh:   Total GPU size: 200 bytes, Total disk size: 408 bytes.
+[2026.12.03-10.27.22:651][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:651][877]LogStaticMesh: NaniteBuild [0.00s]
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Adjacency [0.00s], tris: 44, UVs 1
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Reduce [0.00s]
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Fallback [0.00s], num tris: 44
+[2026.12.03-10.27.22:652][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Input: 1 Clusters, 44 Triangles and 88 Vertices
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Output without splits: 1 Clusters, 44 Triangles and 88 Vertices
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Output with splits: 1 Clusters, 44 Triangles and 88 Vertices
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 1, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:652][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Root: GPU size: 1072 bytes. 1 Pages. 1072.000 bytes per page (3.271% utilization).
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Page data disk size: 1364 bytes. Fixup data size: 56 bytes.
+[2026.12.03-10.27.22:652][877]LogStaticMesh:   Total GPU size: 1072 bytes, Total disk size: 1420 bytes.
+[2026.12.03-10.27.22:652][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:652][877]LogStaticMesh: NaniteBuild [0.00s]
+[2026.12.03-10.27.22:655][877]LogStaticMesh: Built static mesh [0.01s] /Game/Maps/beta_bunker_migrate/bedroomscontent/bedroom_chair.bedroom_chair
+[2026.12.03-10.27.22:655][877]LogStaticMesh: Adjacency [0.00s], tris: 380, UVs 1
+[2026.12.03-10.27.22:658][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.03-10.27.22:658][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:661][877]LogStaticMesh: Built static mesh [0.02s] /Game/Maps/beta_bunker_migrate/bedroomscontent/poster.poster
+[2026.12.03-10.27.22:686][877]LogStaticMesh: Reduce [0.03s]
+[2026.12.03-10.27.22:695][877]LogStaticMesh: Fallback [0.01s], num tris: 325
+[2026.12.03-10.27.22:696][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Input: 6 Clusters, 757 Triangles and 792 Vertices
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Output without splits: 6 Clusters, 757 Triangles and 792 Vertices
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Output with splits: 6 Clusters, 757 Triangles and 792 Vertices
+[2026.12.03-10.27.22:697][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 6, Slow Path Clusters: 0, 1 Material: 6, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:697][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Root: GPU size: 9776 bytes. 1 Pages. 9776.000 bytes per page (29.834% utilization).
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Page data disk size: 8412 bytes. Fixup data size: 120 bytes.
+[2026.12.03-10.27.22:697][877]LogStaticMesh:   Total GPU size: 9776 bytes, Total disk size: 8532 bytes.
+[2026.12.03-10.27.22:697][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:697][877]LogStaticMesh: NaniteBuild [0.04s]
+[2026.12.03-10.27.22:704][877]LogStaticMesh: Built static mesh [0.06s] /Game/Maps/beta_bunker_migrate/bedroomscontent/bedroom_lamp.bedroom_lamp
+[2026.12.03-10.27.22:724][877]LogStaticMesh: Display: Building static mesh curved_pipe (Required Memory Estimate: 1.300757 MB)...
+[2026.12.03-10.27.22:728][877]LogStaticMesh: Display: Building static mesh long_pipe (Required Memory Estimate: 0.445811 MB)...
+[2026.12.03-10.27.22:728][877]LogStaticMesh: Display: Building static mesh small_pipe (Required Memory Estimate: 0.445918 MB)...
+[2026.12.03-10.27.22:730][877]LogStaticMesh: Display: Building static mesh sign (Required Memory Estimate: 0.027731 MB)...
+[2026.12.03-10.27.22:731][877]LogStaticMesh: Adjacency [0.00s], tris: 12, UVs 1
+[2026.12.03-10.27.22:731][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.03-10.27.22:731][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:731][877]LogStaticMesh: Reduce [0.00s]
+[2026.12.03-10.27.22:731][877]LogStaticMesh: Fallback [0.00s], num tris: 12
+[2026.12.03-10.27.22:731][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:731][877]LogStaticMesh:   Input: 1 Clusters, 12 Triangles and 24 Vertices
+[2026.12.03-10.27.22:731][877]LogStaticMesh:   Output without splits: 1 Clusters, 12 Triangles and 24 Vertices
+[2026.12.03-10.27.22:731][877]LogStaticMesh:   Output with splits: 1 Clusters, 12 Triangles and 24 Vertices
+[2026.12.03-10.27.22:731][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 1, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:731][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:732][877]LogStaticMesh:   Root: GPU size: 396 bytes. 1 Pages. 396.000 bytes per page (1.208% utilization).
+[2026.12.03-10.27.22:732][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:732][877]LogStaticMesh:   Page data disk size: 592 bytes. Fixup data size: 56 bytes.
+[2026.12.03-10.27.22:732][877]LogStaticMesh:   Total GPU size: 396 bytes, Total disk size: 648 bytes.
+[2026.12.03-10.27.22:732][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:732][877]LogStaticMesh: NaniteBuild [0.00s]
+[2026.12.03-10.27.22:732][877]LogStaticMesh: Adjacency [0.00s], tris: 280, UVs 1
+[2026.12.03-10.27.22:733][877]LogStaticMesh: Adjacency [0.00s], tris: 280, UVs 1
+[2026.12.03-10.27.22:733][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.333333
+[2026.12.03-10.27.22:733][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:733][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.333333
+[2026.12.03-10.27.22:733][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:734][877]LogStaticMesh: Built static mesh [0.01s] /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/sign.sign
+[2026.12.03-10.27.22:735][877]LogStaticMesh: Adjacency [0.00s], tris: 840, UVs 1
+[2026.12.03-10.27.22:739][877]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.03-10.27.22:739][877]LogStaticMesh: Leaves [0.00s]
+[2026.12.03-10.27.22:750][877]LogStaticMesh: Reduce [0.02s]
+[2026.12.03-10.27.22:750][877]LogStaticMesh: Reduce [0.02s]
+[2026.12.03-10.27.22:754][877]LogStaticMesh: Fallback [0.00s], num tris: 279
+[2026.12.03-10.27.22:754][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:754][877]LogStaticMesh:   Input: 7 Clusters, 657 Triangles and 745 Vertices
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Output without splits: 7 Clusters, 657 Triangles and 745 Vertices
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Output with splits: 7 Clusters, 657 Triangles and 745 Vertices
+[2026.12.03-10.27.22:755][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 7, Slow Path Clusters: 0, 1 Material: 7, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:755][877]LogStaticMesh: Fallback [0.00s], num tris: 265
+[2026.12.03-10.27.22:755][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Root: GPU size: 9340 bytes. 1 Pages. 9340.000 bytes per page (28.503% utilization).
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Page data disk size: 7624 bytes. Fixup data size: 120 bytes.
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Total GPU size: 9340 bytes, Total disk size: 7744 bytes.
+[2026.12.03-10.27.22:755][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:755][877]LogStaticMesh: NaniteBuild [0.02s]
+[2026.12.03-10.27.22:755][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Input: 7 Clusters, 657 Triangles and 747 Vertices
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Output without splits: 7 Clusters, 657 Triangles and 747 Vertices
+[2026.12.03-10.27.22:755][877]LogStaticMesh:   Output with splits: 7 Clusters, 657 Triangles and 747 Vertices
+[2026.12.03-10.27.22:755][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 7, Slow Path Clusters: 0, 1 Material: 7, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:756][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:756][877]LogStaticMesh:   Root: GPU size: 9492 bytes. 1 Pages. 9492.000 bytes per page (28.967% utilization).
+[2026.12.03-10.27.22:756][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:756][877]LogStaticMesh:   Page data disk size: 7552 bytes. Fixup data size: 120 bytes.
+[2026.12.03-10.27.22:756][877]LogStaticMesh:   Total GPU size: 9492 bytes, Total disk size: 7672 bytes.
+[2026.12.03-10.27.22:756][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:756][877]LogStaticMesh: NaniteBuild [0.02s]
+[2026.12.03-10.27.22:759][877]LogStaticMesh: Built static mesh [0.03s] /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/pipesAndWires/small_pipe.small_pipe
+[2026.12.03-10.27.22:760][877]LogStaticMesh: Built static mesh [0.03s] /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/pipesAndWires/long_pipe.long_pipe
+[2026.12.03-10.27.22:780][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/table_in_bedrooms_.table_in_bedrooms_ (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.22:788][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/posters_1.posters_1 (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.22:818][877]LogStaticMesh: Reduce [0.08s]
+[2026.12.03-10.27.22:851][877]LogStaticMesh: Fallback [0.04s], num tris: 463
+[2026.12.03-10.27.22:854][877]LogStaticMesh: ConstrainClusters:
+[2026.12.03-10.27.22:854][877]LogStaticMesh:   Input: 14 Clusters, 1719 Triangles and 1500 Vertices
+[2026.12.03-10.27.22:854][877]LogStaticMesh:   Output without splits: 14 Clusters, 1719 Triangles and 1502 Vertices
+[2026.12.03-10.27.22:854][877]LogStaticMesh:   Output with splits: 14 Clusters, 1719 Triangles and 1502 Vertices
+[2026.12.03-10.27.22:854][877]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 14, Slow Path Clusters: 0, 1 Material: 14, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.03-10.27.22:855][877]LogStaticMesh: WritePages: 1
+[2026.12.03-10.27.22:855][877]LogStaticMesh:   Root: GPU size: 19592 bytes. 1 Pages. 19592.000 bytes per page (59.790% utilization).
+[2026.12.03-10.27.22:855][877]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.03-10.27.22:855][877]LogStaticMesh:   Page data disk size: 16252 bytes. Fixup data size: 152 bytes.
+[2026.12.03-10.27.22:855][877]LogStaticMesh:   Total GPU size: 19592 bytes, Total disk size: 16404 bytes.
+[2026.12.03-10.27.22:855][877]LogStaticMesh: Encode [0.00s]
+[2026.12.03-10.27.22:855][877]LogStaticMesh: NaniteBuild [0.12s]
+[2026.12.03-10.27.22:862][877]LogStaticMesh: Built static mesh [0.14s] /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/pipesAndWires/curved_pipe.curved_pipe
+[2026.12.03-10.27.23:125][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/pipesAndWires/curved_pipe_texture_copy.curved_pipe_texture_copy (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:126][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/pipesAndWires/long_pipe_texture_copy.long_pipe_texture_copy (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:144][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/pipesAndWires/small_pipe_texture_copy.small_pipe_texture_copy (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:205][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/RustPartsForCorridors/signs_texture_exit.signs_texture_exit (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:212][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/low-poly-80s-computer-v3/textures/Old_Computer_V3.Old_Computer_V3 (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 102.583323 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:548][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/low-poly-80s-computer-v3/textures/Screen_Emit.Screen_Emit (TFO_AutoDXT, 512x512 x1x1x1) (Required Memory Estimate: 30.83325 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:590][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/bedroom_lamp_teture_copy.bedroom_lamp_teture_copy (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.23:627][877]LogTexture: Display: Building texture TwoD: /Game/Maps/beta_bunker_migrate/bedroomscontent/poster_2.poster_2 (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 280.999983 MB), EncodeSpeed: Fast
+[2026.12.03-10.27.24:102][877]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.03-10.27.24:122][877]LogAssetEditorSubsystem: Opening Asset editor for World /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta
+[2026.12.03-10.27.24:122][877]Cmd: MAP LOAD FILE="F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.03-10.27.24:260][877]LogWorld: UWorld::CleanupWorld for Bunker_Level_Alpha, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.27.24:264][877]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-10.27.24:265][877]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.27.24:345][877]LogAudio: Display: Audio Device unregistered from world 'Bunker_Level_Alpha'.
+[2026.12.03-10.27.24:391][877]LogUObjectHash: Compacting FUObjectHashTables data took   1.89ms
+[2026.12.03-10.27.24:548][877]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.27.24:552][877]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.27.24:618][877]LogUObjectHash: Compacting FUObjectHashTables data took   2.02ms
+[2026.12.03-10.27.24:668][877]LogUObjectHash: Compacting FUObjectHashTables data took   2.00ms
+[2026.12.03-10.27.24:720][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.27.24:720][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.27.24:720][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.27.24:721][877]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.27.24:811][877]LogAudio: Display: Audio Device (ID: 1) registered with world 'Bunker_beta'.
+[2026.12.03-10.27.24:811][877]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.03-10.27.24:914][877]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.03-10.27.24:977][877]LogUObjectHash: Compacting FUObjectHashTables data took   1.75ms
+[2026.12.03-10.27.25:009][877]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.03-10.27.25:010][877]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.392ms to complete.
+[2026.12.03-10.27.40:615][308]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.Bunker_beta
+[2026.12.03-10.28.59:982][888]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.03-10.28.59:982][888]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.03-10.28.59:982][888]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftInputAction has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.03-10.28.59:982][888]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.03-10.28.59:982][888]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.03-10.29.19:525][662]LogBlueprint: Compiling Blueprint '/Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.Bunker_beta'
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.29.19:528][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.29.19:529][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.29.19:529][662]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.29.19:714][662]LogUObjectHash: Compacting FUObjectHashTables data took   2.02ms
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: ================================================
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Total job queries 473, among them cache hits 180 (38.05%), DDC hits 201 (42.49%), Duplicates 22 (4.65%)
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Tracking 269 distinct input hashes that result in 188 distinct outputs (69.89%)
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: RAM used: 1.60 MiB of 819.20 MiB budget. Usage: 0.20%
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Shaders Compiled: 78
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Jobs assigned 78, completed 78 (100%)
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Average time worker was idle: 123.83 s
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Time job spent in pending queue: average 0.15 s, longest 0.34 s
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Job execution time: average 4.13 s, max 6.34 s
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Job life time (pending + execution): average 4.28 s, max 6.67
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Shader code size: total 742.223 KiB, numShaders 78, average 9.516 KiB, min 2.875 KiB, max 20.141 KiB
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 12.93 s
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Jobs were issued in 32 batches (only local compilation was used), average 2.44 jobs/batch
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Average processing rate: 6.03 jobs/sec
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Total thread time: 45.041 s
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Total thread preprocess time: 14.555 s
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Percentage time preprocessing: 32.31%
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Effective parallelization: 3.48 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.435396
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    2 times, average 1.60 sec, max 2.21 sec, min 1.00 sec)
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display:                                 FTranslucentLightingInjectPS (compiled   24 times, average 0.74 sec, max 1.01 sec, min 0.47 sec)
+[2026.12.03-10.29.39:757][414]LogShaderCompilers: Display:                                FVolumetricFogLightFunctionPS (compiled    4 times, average 0.61 sec, max 0.63 sec, min 0.59 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: FLumenDirectLightingShadowMaskFromLightAttenuationWithLightFunctionCS (compiled   20 times, average 0.60 sec, max 0.72 sec, min 0.29 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    3 times, average 0.56 sec, max 0.79 sec, min 0.43 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display:                                 FTranslucentLightingInjectPS - 39.35% of total time (compiled   24 times, average 0.74 sec, max 1.01 sec, min 0.47 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: FLumenDirectLightingShadowMaskFromLightAttenuationWithLightFunctionCS - 26.76% of total time (compiled   20 times, average 0.60 sec, max 0.72 sec, min 0.29 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display:                                             FDebugViewModePS - 7.11% of total time (compiled    2 times, average 1.60 sec, max 2.21 sec, min 1.00 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display:                                FVolumetricFogLightFunctionPS - 5.40% of total time (compiled    4 times, average 0.61 sec, max 0.63 sec, min 0.59 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display:                                  TSlateMaterialShaderVSfalse - 4.40% of total time (compiled    6 times, average 0.33 sec, max 0.42 sec, min 0.25 sec)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: === Material stats ===
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Materials Translated:    232
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Material Total Translate Time: 0.34 s
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Material Translation Only: 0.15 s (45%)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: Material Cache Hits: 17 (7%)
+[2026.12.03-10.29.39:758][414]LogShaderCompilers: Display: ================================================
+[2026.12.03-10.30.10:813][554]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3292.045166
+[2026.12.03-10.30.11:812][557]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-10.30.11:812][557]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3292.711426, Update Interval: 322.929169
+[2026.12.03-10.30.22:079][692]LogEditorTransaction: Undo Change Class Pin Value
+[2026.12.03-10.30.25:967][836]LogBlueprint: Compiling Blueprint '/Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta:PersistentLevel.Bunker_beta'
+[2026.12.03-10.30.25:969][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.30.25:969][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Message node  Invalid Message Node  has an invalid interface.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "FS_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  <Unnamed>  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] In use pin  Target  no longer exists on node  Invalid Message Node . Please refresh node or break links to remove pin.
+[2026.12.03-10.30.25:970][836]LogBlueprint: Error: [AssetLog] F:\Game Projects\SIPS\SIPS-Beta\Content\Maps\beta_bunker_migrate\Bunker_beta.umap: [Compiler] Could not find a function named "wiring_enable" in 'Bunker_beta'.
+Make sure 'Bunker_beta' has been compiled for  Invalid Message Node
+[2026.12.03-10.30.26:112][836]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.03-10.30.28:685][934]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-10.30.28:755][934]LogFileHelpers: Saving Map: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.03-10.30.28:756][934]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/beta_bunker_migrate/Bunker_beta] ([2] browsable assets)...
+[2026.12.03-10.30.28:756][934]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/beta_bunker_migrate/Bunker_beta]
+[2026.12.03-10.30.28:858][934]LogUObjectHash: Compacting FUObjectHashTables data took   1.97ms
+[2026.12.03-10.30.30:229][934]LogSavePackage: Moving output files for package: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.03-10.30.30:230][934]LogSavePackage: Moving 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Bunker_beta9D4B41EE43A9610505A5A1A7297C9893.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap'
+[2026.12.03-10.30.30:288][934]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.60 sec (total: 18.5 sec)
+[2026.12.03-10.30.30:362][934]LogContentValidation: Enabled validators:
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-10.30.30:362][934]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-10.30.30:362][934]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-10.30.30:362][934]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-10.30.30:363][934]AssetCheck: /Game/Maps/beta_bunker_migrate/Bunker_beta Validating asset
+[2026.12.03-10.30.30:363][934]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-10.30.30:363][934]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-10.30.30:430][934]LogSourceControl: Display: Uncontrolled Changelist persistency file saved F:/Game Projects/SIPS/SIPS-Beta/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.03-10.31.45:070][998]LogSlate: Window 'Bunker_beta' being destroyed
+[2026.12.03-10.31.45:076][998]LogSlate: Window 'Bunker_beta' being destroyed
+[2026.12.03-10.31.45:158][998]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:158][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:186][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:186][998]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:186][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:193][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:194][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:194][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:323][998]LogWorld: UWorld::CleanupWorld for World_20, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:323][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:455][998]LogWorld: UWorld::CleanupWorld for World_29, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:455][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:473][998]LogWorld: UWorld::CleanupWorld for World_28, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:473][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:614][998]LogWorld: UWorld::CleanupWorld for World_32, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:614][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:651][998]LogWorld: UWorld::CleanupWorld for World_37, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.45:651][998]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.45:687][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:694][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:694][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.45:694][998]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:077][998]LogUObjectHash: Compacting FUObjectHashTables data took   1.70ms
+[2026.12.03-10.31.46:188][  0]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:195][  0]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:195][  0]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:195][  0]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:690][ 14]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:696][ 14]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:696][ 14]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.46:696][ 14]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:191][ 35]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:197][ 35]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:197][ 35]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:197][ 35]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:691][ 53]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:698][ 54]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:698][ 54]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.47:698][ 54]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:192][ 72]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:199][ 73]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:199][ 73]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:199][ 73]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:333][ 74]LogUObjectHash: Compacting FUObjectHashTables data took   1.79ms
+[2026.12.03-10.31.48:484][ 74]LogStall: Shutdown...
+[2026.12.03-10.31.48:492][ 74]LogStall: Shutdown complete.
+[2026.12.03-10.31.48:533][ 74]LogSlate: Window 'BetaBuild - Unreal Editor' being destroyed
+[2026.12.03-10.31.48:693][ 74]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:701][ 74]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:701][ 74]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.48:701][ 74]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:073][ 74]Cmd: QUIT_EDITOR
+[2026.12.03-10.31.49:073][ 75]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.03-10.31.49:110][ 75]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.03-10.31.49:121][ 75]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.03-10.31.49:121][ 75]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.03-10.31.49:174][ 75]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.49:175][ 75]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-10.31.49:177][ 75]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.49:178][ 75]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.12.03-10.31.49:194][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:201][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:201][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:201][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:247][ 75]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.03-10.31.49:332][ 75]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.03-10.31.49:361][ 75]LogWorld: UWorld::CleanupWorld for World_36, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.49:361][ 75]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.49:367][ 75]LogWorld: UWorld::CleanupWorld for World_35, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.49:367][ 75]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.49:373][ 75]LogWorld: UWorld::CleanupWorld for World_19, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-10.31.49:373][ 75]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-10.31.49:396][ 75]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.03-10.31.49:404][ 75]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.03-10.31.49:695][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:702][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:702][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:702][ 75]LogFileManager: Warning: MoveFile was unable to move 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.12.03-10.31.49:923][ 75]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.12.03-10.31.49:923][ 75]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.03-10.31.49:923][ 75]LogAudio: Display: Audio Device unregistered from world 'Bunker_beta'.
+[2026.12.03-10.31.49:923][ 75]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.03-10.31.49:923][ 75]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.12.03-10.31.49:952][ 75]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-10.31.49:987][ 75]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.03-10.31.49:987][ 75]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.03-10.31.50:061][ 75]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.12.03-10.31.50:091][ 75]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.03-10.31.50:094][ 75]LogExit: Preparing to exit.
+[2026.12.03-10.31.50:196][ 75]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings6920BEDF418112DA4D118C99521DD090.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.03-10.31.50:206][ 75]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsE9DDCCDE4E7B1226BB0586873D528AE1.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.03-10.31.50:207][ 75]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettingsD413AF764881DF0D997C378389A7943C.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.03-10.31.50:207][ 75]LogFileManager: Error: Error moving file 'F:/Game Projects/SIPS/SIPS-Beta/Saved/EditorPerProjectUserSettings313C11D343ACE0775A58F5A8EB9500CA.tmp' to 'F:/Game Projects/SIPS/SIPS-Beta/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.12.03-10.31.51:047][ 75]LogUObjectHash: Compacting FUObjectHashTables data took   1.98ms
+[2026.12.03-10.31.51:082][ 75]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.03-10.31.51:771][ 75]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.03-10.31.51:771][ 75]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.03-10.31.51:783][ 75]LogEditorDataStorage: Deinitializing
+[2026.12.03-10.31.51:794][ 75]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.12.03-10.31.51:794][ 75]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.12.03-10.31.51:794][ 75]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.12.03-10.31.51:794][ 75]LogEditorDataStorage: Resetting TEDS Core.
+[2026.12.03-10.31.51:812][ 75]LogEditorDataStorage: Reset TEDS Core.
+[2026.12.03-10.31.51:812][ 75]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.12.03-10.31.52:408][ 75]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.03-10.31.52:562][ 75]LogExit: Editor shut down
+[2026.12.03-10.31.52:594][ 75]LogExit: Transaction tracking system shut down
+[2026.12.03-10.31.53:192][ 75]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.03-10.31.53:192][ 75]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.03-10.31.53:272][ 75]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.03-10.31.53:272][ 75]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.03-10.31.53:659][ 75]LogExit: Object subsystem successfully closed.
+[2026.12.03-10.31.53:786][ 75]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.12.03-10.31.54:182][ 75]LogObjectProfiler: Shutdown
+[2026.12.03-10.31.54:183][ 75]LogMemoryProfiler: Shutdown
+[2026.12.03-10.31.54:183][ 75]LogNetworkingProfiler: Shutdown
+[2026.12.03-10.31.54:184][ 75]LogLoadingProfiler: Shutdown
+[2026.12.03-10.31.54:184][ 75]LogTimingProfiler: Shutdown
+[2026.12.03-10.31.54:195][ 75]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.03-10.31.54:196][ 75]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.03-10.31.54:196][ 75]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.12.03-10.31.54:196][ 75]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.12.03-10.31.54:196][ 75]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.12.03-10.31.55:509][ 75]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.03-10.31.55:512][ 75]RenderDocPlugin: plugin has been unloaded.
+[2026.12.03-10.31.55:525][ 75]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.03-10.31.55:550][ 75]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.03-10.31.55:550][ 75]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BFD5045A9-44E1-D5D1-ACC5-E5818E3BEA73%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.4-58902052%2B%2B%2BUE5%2BRelease-5.8&UserID=c139de47408b0edaa1afdc80367399ac%7Cc367867ef2a643b6905ee8427e1babfd%7C79639397-8926-4351-9897-17537136a7a7&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.03-10.31.56:132][ 75]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.03-10.31.56:137][ 75]LogXGEController: Cleaning working directory: C:/Users/ASUS/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2026.12.03-10.31.56:155][ 75]LogPakFile: Destroying PakPlatformFile
+[2026.12.03-10.31.57:148][ 75]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.03-10.31.57:214][ 75]LogExit: Exiting.
+[2026.12.03-10.31.57:298][ 75]Log file closed, 12/03/26 05:31:57
