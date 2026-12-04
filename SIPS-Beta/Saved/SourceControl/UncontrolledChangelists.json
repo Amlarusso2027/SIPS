@@ -1,0 +1,52 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Blueprints/BP_BobyEscape.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Cinematics/BetaBobyEscape.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/NPCs/AI/BP_BobyStill.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Environment/Puzzles/Boby_containment/BP_boby_button.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Cinematics/BetaBobyContained.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/NPCs/AI/BP_Boby.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/NPCs/AI/Tasks/BTTask_ChasePlayer.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/Alpha_Bunker/Bunker_Level_Alpha.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/start.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/4000Song.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/4000Song.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/escape.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/broken.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/far.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/fixed.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/infection.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/near.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Audio/over.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/MainMenu/WBP_TitleDrop.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/MainMenu/WBP_MainMenu.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/NPCs/AI/BT_Boby.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/EA_Bunker.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Beta/Content/start.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/M_InteractHighlight.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BP_TestButton.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BPI_Interactable.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/FoodSynth/BP_FoodSynthesizer.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/MI_Highlight_Faint.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/MI_Highlight_Strong.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Blueprints/Interaction/BPC_Interactor.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/Bunker_Level_Alpha.umap",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/BP_WiringStation.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Maps/minigameprops/small_el_block.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/M_WirePiece.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WiringBoard.uasset",
+				"F:/Game Projects/SIPS/SIPS-Beta/Content/Environment/Puzzles/Wiring/WBP_WireCell.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Ethan&Andrew/Content/Maps/Bunker_Level_Alpha.umap",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Ethan&Andrew/Content/Cinematics/BobyEscape.uasset",
+				"C:/Users/ecuzdarwin/Documents/GitHub/SIPS/SIPS-Ethan&Andrew/Content/Blueprints/BP_BobyEscape.uasset"
+			]
+		}
+	]
+}
