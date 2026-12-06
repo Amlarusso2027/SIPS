@@ -5140,3 +5140,525 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.06-23.18.41:928][462]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
 [2026.12.06-23.18.41:936][462]LogUObjectHash: Compacting FUObjectHashTables data took   1.81ms
 [2026.12.06-23.18.41:958][463]LogPlayLevel: Display: Destroying online subsystem :Context_34
+[2026.12.06-23.20.45:449][317]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4625.046875
+[2026.12.06-23.20.45:528][326]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.06-23.20.45:528][326]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4625.117676, Update Interval: 308.443237
+[2026.12.06-23.21.07:847][340]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.06-23.21.07:853][340]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.06-23.21.07:853][340]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.06-23.21.07:853][340]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_MainMenu
+[2026.12.06-23.21.07:856][340]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002649s)
+[2026.12.06-23.21.07:856][340]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_MainMenu.L_MainMenu to /Game/Maps/UEDPIE_0_L_MainMenu.L_MainMenu (0.002692s)
+[2026.12.06-23.21.07:893][340]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.06-23.21.07:900][340]LogChaosDD: Creating Chaos Debug Draw Scene for world L_MainMenu
+[2026.12.06-23.21.07:902][340]LogPlayLevel: PIE: World Init took: (0.002050s)
+[2026.12.06-23.21.07:902][340]LogAudio: Display: Creating Audio Device:                 Id: 14, Scope: Unique, Realtime: True
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.06-23.21.07:902][340]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.06-23.21.07:902][340]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.06-23.21.07:902][340]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.06-23.21.07:902][340]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.06-23.21.07:902][340]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.06-23.21.07:902][340]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.06-23.21.07:908][340]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.21.07:908][340]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.21.07:909][340]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.21.07:909][340]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.21.07:910][340]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.21.07:910][340]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.21.07:914][340]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.06-23.21.07:914][340]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.06-23.21.07:914][340]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.06-23.21.07:915][340]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.06-23.21.07:919][340]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.06-23.21.07:919][340]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.06-23.21.07:919][340]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.06-23.21.07:919][340]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Roland Rubix 22)
+[2026.12.06-23.21.07:919][340]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.06-23.21.07:919][340]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.06-23.21.07:919][340]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.06-23.21.07:919][340]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=14
+[2026.12.06-23.21.07:922][340]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=14
+[2026.12.06-23.21.07:923][340]LogInit: FAudioDevice initialized with ID 14.
+[2026.12.06-23.21.07:923][340]LogAudio: Display: Audio Device (ID: 14) registered with world 'L_MainMenu'.
+[2026.12.06-23.21.07:923][340]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 14
+[2026.12.06-23.21.07:924][340]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.21.07:927][340]LogLoad: Game class is 'GM_MainMenu_C'
+[2026.12.06-23.21.07:928][340]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_MainMenu.L_MainMenu up for play (max tick rate 0) at 2026.12.06-18.21.07
+[2026.12.06-23.21.07:928][340]LogWorld: Bringing up level for play took: 0.000867
+[2026.12.06-23.21.07:930][340]LogOnline: OSS: Created online subsystem instance for: :Context_35
+[2026.12.06-23.21.07:931][340]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.06-23.21.07:931][340]PIE: Server logged in
+[2026.12.06-23.21.07:933][340]PIE: Play in editor total start time 0.081 seconds.
+[2026.12.06-23.21.18:816][636]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.06-23.21.20:067][786]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Maps/beta_bunker_migrate/Bunker_beta"
+[2026.12.06-23.21.20:067][786]LogNet: Browse: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.21.20:067][786]LogLoad: LoadMap: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.21.20:067][786]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_MainMenu
+[2026.12.06-23.21.20:069][786]LogWorld: UWorld::CleanupWorld for L_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.06-23.21.20:069][786]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.21.20:134][786]LogAudio: Display: Audio Device unregistered from world 'L_MainMenu'.
+[2026.12.06-23.21.20:137][786]LogUObjectHash: Compacting FUObjectHashTables data took   1.60ms
+[2026.12.06-23.21.20:140][786]LogStreaming: Display: FlushAsyncLoading(636): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.06-23.21.20:210][786]LogAudio: Display: Audio Device (ID: 14) registered with world 'Bunker_beta'.
+[2026.12.06-23.21.20:210][786]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.06-23.21.20:212][786]LogPlayLevel: PIE: World Init took: (0.002299s)
+[2026.12.06-23.21.20:212][786]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.06-23.21.20:229][786]LogWorld: Bringing World /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta up for play (max tick rate 0) at 2026.12.06-18.21.20
+[2026.12.06-23.21.20:230][786]LogWorld: Bringing up level for play took: 0.017400
+[2026.12.06-23.21.20:237][786]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.06-23.21.20:237][786]LogLoad: Took 0.169688 seconds to LoadMap(/Game/Maps/beta_bunker_migrate/Bunker_beta)
+[2026.12.06-23.21.20:237][786]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.21.20:291][788]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.06-23.21.20:291][788]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2026.12.06-23.21.20:291][788]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.06-23.21.22:143][  9]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.06-23.21.22:143][  9]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2026.12.06-23.21.23:277][145]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.21.24:245][261]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.21.29:003][831]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.21.33:328][349]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.06-23.21.33:328][349]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> CaptureDuringMouseDown
+[2026.12.06-23.21.38:370][954]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.06-23.21.38:370][954]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2026.12.06-23.21.39:353][ 72]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.21.40:148][167]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.06-23.21.40:148][167]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> CaptureDuringMouseDown
+[2026.12.06-23.21.46:041][874]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.06-23.21.46:041][874]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2026.12.06-23.21.49:408][278]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.21.51:335][509]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.21.55:522][  7]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.21.55:522][  7]LogWorld: BeginTearingDown for /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.06-23.21.55:522][  7]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.06-23.21.55:524][  7]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.06-23.21.55:528][  7]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.21.55:531][  7]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.06-23.21.55:538][  7]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.21.55:586][  7]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.21.55:586][  7]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 14
+[2026.12.06-23.21.55:587][  7]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=14, StreamState=4
+[2026.12.06-23.21.55:592][  7]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.06-23.21.55:602][  7]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.06-23.21.55:653][  8]LogPlayLevel: Display: Destroying online subsystem :Context_35
+[2026.12.06-23.22.10:287][406]LogUObjectHash: Compacting FUObjectHashTables data took   1.51ms
+[2026.12.06-23.22.14:129][406]LogSlate: Window 'Save Content' being destroyed
+[2026.12.06-23.22.14:137][406]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-23.22.14:188][406]LogFileHelpers: Saving Package: /Game/Dialogue/AldotheApache
+[2026.12.06-23.22.14:195][406]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Dialogue/AldotheApache] ([1] browsable assets)...
+[2026.12.06-23.22.14:196][406]OBJ SavePackage: Finished generating thumbnails for package [/Game/Dialogue/AldotheApache]
+[2026.12.06-23.22.14:196][406]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Dialogue/AldotheApache" FILE="../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Dialogue/AldotheApache.uasset" SILENT=true
+[2026.12.06-23.22.14:205][406]LogSavePackage: Moving output files for package: /Game/Dialogue/AldotheApache
+[2026.12.06-23.22.14:206][406]LogSavePackage: Moving '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/AldotheApache692EA0B54DAB369EA7F747ACB7318333.tmp' to '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Dialogue/AldotheApache.uasset'
+[2026.12.06-23.22.14:270][406]LogFileHelpers: InternalPromptForCheckoutAndSave took 132.744 ms (total: 2.75 sec)
+[2026.12.06-23.22.14:270][406]LogStreaming: Display: FlushAsyncLoading(637): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.06-23.22.14:336][406]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.06-23.22.14:352][406]LogAssetEditorSubsystem: Opening Asset editor for World /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta
+[2026.12.06-23.22.14:352][406]Cmd: MAP LOAD FILE="../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.06-23.22.14:398][406]LogWorld: UWorld::CleanupWorld for L_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.06-23.22.14:398][406]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.22.14:436][406]LogAudio: Display: Audio Device unregistered from world 'L_MainMenu'.
+[2026.12.06-23.22.14:442][406]LogUObjectHash: Compacting FUObjectHashTables data took   1.54ms
+[2026.12.06-23.22.14:446][406]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.06-23.22.14:448][406]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.22.14:485][406]LogUObjectHash: Compacting FUObjectHashTables data took   1.75ms
+[2026.12.06-23.22.14:520][406]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.12.06-23.22.14:579][406]LogAudio: Display: Audio Device (ID: 1) registered with world 'Bunker_beta'.
+[2026.12.06-23.22.14:579][406]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.06-23.22.14:620][406]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.06-23.22.14:661][406]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2026.12.06-23.22.14:668][406]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.06-23.22.14:668][406]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.14ms to complete.
+[2026.12.06-23.22.14:754][406]LogContentValidation: Enabled validators:
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-23.22.14:755][406]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-23.22.14:755][406]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.06-23.22.14:755][406]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-23.22.14:755][406]AssetCheck: /Game/Dialogue/AldotheApache Validating asset
+[2026.12.06-23.22.14:755][406]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-23.22.14:755][406]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-23.22.14:826][406]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.06-23.22.35:888][648]LogStreaming: Display: FlushAsyncLoading(639): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.06-23.22.35:900][648]LogStaticMesh: Display: Building static mesh food_machine (Required Memory Estimate: 0.83809 MB)...
+[2026.12.06-23.22.35:902][648]LogStaticMesh: Adjacency [0.00s], tris: 530, UVs 1
+[2026.12.06-23.22.35:904][648]LogStaticMesh: Clustering [0.00s]. Ratio: 1.600000
+[2026.12.06-23.22.35:904][648]LogStaticMesh: Leaves [0.00s]
+[2026.12.06-23.22.35:914][648]LogStaticMesh: Reduce [0.01s]
+[2026.12.06-23.22.35:917][648]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/Maps/Alpha_Bunker/Cafeassets/food_machine) ...
+[2026.12.06-23.22.35:918][648]LogStaticMesh: Fallback [0.00s], num tris: 398
+[2026.12.06-23.22.35:918][648]LogStaticMesh: ConstrainClusters:
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Input: 14 Clusters, 1284 Triangles and 1227 Vertices
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Output without splits: 14 Clusters, 1284 Triangles and 1227 Vertices
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Output with splits: 14 Clusters, 1284 Triangles and 1227 Vertices
+[2026.12.06-23.22.35:918][648]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 14, Slow Path Clusters: 0, 1 Material: 14, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.06-23.22.35:918][648]LogStaticMesh: WritePages: 1
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Root: GPU size: 16712 bytes. 1 Pages. 16712.000 bytes per page (51.001% utilization).
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Page data disk size: 13516 bytes. Fixup data size: 152 bytes.
+[2026.12.06-23.22.35:918][648]LogStaticMesh:   Total GPU size: 16712 bytes, Total disk size: 13668 bytes.
+[2026.12.06-23.22.35:918][648]LogStaticMesh: Encode [0.00s]
+[2026.12.06-23.22.35:919][648]LogStaticMesh: NaniteBuild [0.02s]
+[2026.12.06-23.22.35:921][648]LogStaticMesh: Built static mesh [0.02s] /Game/Maps/Alpha_Bunker/Cafeassets/food_machine.food_machine
+[2026.12.06-23.22.35:925][648]LogMaterial: Display: Material /Engine/EditorMaterials/Cascade/CASC_RenderNormal_MAT.CASC_RenderNormal_MAT needed to set usage flag Nanite
+[2026.12.06-23.22.35:951][648]LogStaticMesh: Warning: Invalid material [CASC_RenderNormal_MAT] used on Nanite static mesh [food_machine]. Only opaque or masked blend modes are currently supported, [BLEND_TranslucentGreyTransmittance] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.06-23.23.07:358][784]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-23.23.07:409][784]LogFileHelpers: Saving Map: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.23.07:410][784]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/beta_bunker_migrate/Bunker_beta] ([2] browsable assets)...
+[2026.12.06-23.23.07:410][784]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/beta_bunker_migrate/Bunker_beta]
+[2026.12.06-23.23.07:460][784]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.06-23.23.07:583][784]LogSavePackage: Moving output files for package: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.23.07:584][784]LogSavePackage: Moving '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/Bunker_betaD228189C4183494F8A54C291A04EE824.tmp' to '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap'
+[2026.12.06-23.23.07:616][784]LogFileHelpers: InternalPromptForCheckoutAndSave took 258.601 ms (total: 3.01 sec)
+[2026.12.06-23.23.07:674][784]LogContentValidation: Enabled validators:
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-23.23.07:674][784]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-23.23.07:674][784]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.06-23.23.07:674][784]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-23.23.07:675][784]AssetCheck: /Game/Maps/beta_bunker_migrate/Bunker_beta Validating asset
+[2026.12.06-23.23.07:675][784]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-23.23.07:675][784]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-23.23.07:690][784]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.06-23.23.14:285][477]LogStreaming: Display: FlushAsyncLoading(640): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.06-23.23.14:302][477]LogTexture: Display: Building texture TwoD: /Game/Maps/Alpha_Bunker/Cafeassets/food_machine_text.food_machine_text (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 309.708323 MB), EncodeSpeed: Fast
+[2026.12.06-23.23.53:030][686]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-23.23.53:084][686]LogFileHelpers: Saving Map: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.23.53:085][686]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/beta_bunker_migrate/Bunker_beta] ([2] browsable assets)...
+[2026.12.06-23.23.53:085][686]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/beta_bunker_migrate/Bunker_beta]
+[2026.12.06-23.23.53:133][686]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2026.12.06-23.23.53:248][686]LogSavePackage: Moving output files for package: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.23.53:248][686]LogSavePackage: Moving '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/Bunker_betaCC3BD11C470DE1875427C9BB98D5E4CC.tmp' to '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap'
+[2026.12.06-23.23.53:271][686]LogFileHelpers: InternalPromptForCheckoutAndSave took 240.141 ms (total: 3.25 sec)
+[2026.12.06-23.23.53:317][686]LogContentValidation: Enabled validators:
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-23.23.53:317][686]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-23.23.53:317][686]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.06-23.23.53:317][686]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-23.23.53:318][686]AssetCheck: /Game/Maps/beta_bunker_migrate/Bunker_beta Validating asset
+[2026.12.06-23.23.53:318][686]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-23.23.53:318][686]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-23.23.59:788][417]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-23.23.59:846][417]LogFileHelpers: Saving Map: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.23.59:847][417]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/beta_bunker_migrate/Bunker_beta] ([2] browsable assets)...
+[2026.12.06-23.23.59:847][417]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/beta_bunker_migrate/Bunker_beta]
+[2026.12.06-23.23.59:894][417]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
+[2026.12.06-23.24.00:010][417]LogSavePackage: Moving output files for package: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.24.00:010][417]LogSavePackage: Moving '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/Bunker_beta08A5CA2940F2101D2CCA8DBD62B1D2B7.tmp' to '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap'
+[2026.12.06-23.24.00:032][417]LogFileHelpers: InternalPromptForCheckoutAndSave took 244.248 ms (total: 3.50 sec)
+[2026.12.06-23.24.00:093][417]LogContentValidation: Enabled validators:
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-23.24.00:093][417]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-23.24.00:093][417]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.06-23.24.00:093][417]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-23.24.00:094][417]AssetCheck: /Game/Maps/beta_bunker_migrate/Bunker_beta Validating asset
+[2026.12.06-23.24.00:094][417]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-23.24.00:094][417]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-23.24.01:206][536]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.06-23.24.01:214][536]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.06-23.24.01:214][536]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.06-23.24.01:214][536]LogPlayLevel: Creating play world package: /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.06-23.24.01:260][536]LogPlayLevel: PIE: StaticDuplicateObject took: (0.045140s)
+[2026.12.06-23.24.01:260][536]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta to /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta (0.045192s)
+[2026.12.06-23.24.01:293][536]LogUObjectHash: Compacting FUObjectHashTables data took   1.57ms
+[2026.12.06-23.24.01:295][536]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.06-23.24.01:297][536]LogPlayLevel: PIE: World Init took: (0.002453s)
+[2026.12.06-23.24.01:297][536]LogAudio: Display: Creating Audio Device:                 Id: 15, Scope: Unique, Realtime: True
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.06-23.24.01:297][536]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.06-23.24.01:297][536]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.06-23.24.01:297][536]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.06-23.24.01:298][536]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.06-23.24.01:298][536]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.06-23.24.01:298][536]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.06-23.24.01:303][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.24.01:303][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.24.01:305][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.24.01:305][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.24.01:306][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.24.01:307][536]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.24.01:311][536]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.06-23.24.01:311][536]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.06-23.24.01:311][536]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.06-23.24.01:312][536]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.06-23.24.01:316][536]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.06-23.24.01:316][536]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.06-23.24.01:316][536]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.06-23.24.01:316][536]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Roland Rubix 22)
+[2026.12.06-23.24.01:317][536]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.06-23.24.01:317][536]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.06-23.24.01:317][536]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.06-23.24.01:317][536]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=15
+[2026.12.06-23.24.01:319][536]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=15
+[2026.12.06-23.24.01:320][536]LogInit: FAudioDevice initialized with ID 15.
+[2026.12.06-23.24.01:320][536]LogAudio: Display: Audio Device (ID: 15) registered with world 'Bunker_beta'.
+[2026.12.06-23.24.01:320][536]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 15
+[2026.12.06-23.24.01:321][536]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.24.01:324][536]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.06-23.24.01:337][536]LogWorld: Bringing World /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta up for play (max tick rate 0) at 2026.12.06-18.24.01
+[2026.12.06-23.24.01:339][536]LogWorld: Bringing up level for play took: 0.014023
+[2026.12.06-23.24.01:343][536]LogOnline: OSS: Created online subsystem instance for: :Context_36
+[2026.12.06-23.24.01:344][536]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.06-23.24.01:347][536]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.06-23.24.01:347][536]PIE: Server logged in
+[2026.12.06-23.24.01:350][536]PIE: Play in editor total start time 0.137 seconds.
+[2026.12.06-23.24.01:442][538]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.06-23.24.01:442][538]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2026.12.06-23.24.01:442][538]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.06-23.24.03:616][797]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.06-23.24.03:617][797]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2026.12.06-23.24.04:590][914]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.24.30:814][ 53]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.24.31:816][173]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.24.33:377][360]LogBlueprintUserMessages: [Bunker_beta_C_5] FAILURE: Food Synthesizer Requires Recalibration
+[2026.12.06-23.24.35:940][667]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.06-23.24.35:940][667]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.06-23.24.35:940][667]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.06-23.24.35:940][667]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.06-23.24.39:756][125]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.06-23.24.39:756][125]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.06-23.24.39:756][125]LogViewport: Display: Player bShowMouseCursor Changed, True -> False
+[2026.12.06-23.24.39:756][125]LogBlueprintUserMessages: [BP_FoodSynthesizer_C_1] SUCCESS: Food Printed!
+[2026.12.06-23.24.41:893][377]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.24.41:893][377]LogWorld: BeginTearingDown for /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.06-23.24.41:893][377]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.06-23.24.41:895][377]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.06-23.24.41:899][377]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.24.41:901][377]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.06-23.24.41:908][377]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.24.41:951][377]LogAudio: Display: Audio Device unregistered from world 'Bunker_beta'.
+[2026.12.06-23.24.41:952][377]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 15
+[2026.12.06-23.24.41:952][377]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=15, StreamState=4
+[2026.12.06-23.24.41:957][377]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.06-23.24.41:960][377]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.24.41:968][377]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2026.12.06-23.24.42:013][378]LogPlayLevel: Display: Destroying online subsystem :Context_36
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: ================================================
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Total job queries 901, among them cache hits 389 (43.17%), DDC hits 238 (26.42%), Duplicates 55 (6.10%)
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Tracking 334 distinct input hashes that result in 207 distinct outputs (61.98%)
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: RAM used: 1.84 MiB of 1.60 GiB budget. Usage: 0.11%
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Shaders Compiled: 326
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Jobs assigned 326, completed 326 (100%)
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Average time worker was idle: 84.15 s
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Time job spent in pending queue: average 0.07 s, longest 0.13 s
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Job execution time: average 0.31 s, max 1.44 s
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Job life time (pending + execution): average 0.38 s, max 1.53
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Shader code size: total 2.257 MiB, numShaders 328, average 7.047 KiB, min 2.98 KiB, max 24.199 KiB
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 34.70 s
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Jobs were issued in 326 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Average processing rate: 9.39 jobs/sec
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Total thread time: 54.548 s
+[2026.12.06-23.24.45:524][786]LogShaderCompilers: Display: Total thread preprocess time: 10.272 s
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Percentage time preprocessing: 18.83%
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Effective parallelization: 1.57 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.157197
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.47 sec, max 0.56 sec, min 0.42 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    5 times, average 0.42 sec, max 0.61 sec, min 0.34 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 0.42 sec, max 0.49 sec, min 0.37 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:            TVelocityPS<EVelocityPassMode::Velocity_Standard> (compiled    1 times, average 0.29 sec, max 0.29 sec, min 0.29 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                                 FDepthOnlyPS (compiled    1 times, average 0.28 sec, max 0.28 sec, min 0.28 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 34.57% of total time (compiled  103 times, average 0.18 sec, max 0.31 sec, min 0.12 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 25.94% of total time (compiled  102 times, average 0.14 sec, max 0.19 sec, min 0.09 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                                 FLumenCardPS - 13.19% of total time (compiled   48 times, average 0.15 sec, max 0.27 sec, min 0.09 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                                 FLumenCardVS - 11.05% of total time (compiled   45 times, average 0.13 sec, max 0.19 sec, min 0.08 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display:                                             FDebugViewModePS - 3.87% of total time (compiled    5 times, average 0.42 sec, max 0.61 sec, min 0.34 sec)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: === Material stats ===
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Materials Translated:    297
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Material Total Translate Time: 0.19 s
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Material Translation Only: 0.06 s (29%)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: Material Cache Hits: 4 (1%)
+[2026.12.06-23.24.45:525][786]LogShaderCompilers: Display: ================================================
+[2026.12.06-23.26.00:792][235]Cmd: DELETE
+[2026.12.06-23.26.00:792][235]Cmd: ACTOR DELETE
+[2026.12.06-23.26.00:816][235]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.06-23.26.00:852][235]LogUObjectHash: Compacting FUObjectHashTables data took   1.96ms
+[2026.12.06-23.26.00:857][235]LogEditorActor: Deleted 1 Actors (0.054 secs)
+[2026.12.06-23.26.46:115][150]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4985.655273
+[2026.12.06-23.26.46:182][158]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.06-23.26.46:182][158]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4985.714355, Update Interval: 345.741150
+[2026.12.06-23.26.46:671][217]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-23.26.46:719][217]LogFileHelpers: Saving Map: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.26.46:720][217]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/beta_bunker_migrate/Bunker_beta] ([2] browsable assets)...
+[2026.12.06-23.26.46:720][217]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/beta_bunker_migrate/Bunker_beta]
+[2026.12.06-23.26.46:770][217]LogUObjectHash: Compacting FUObjectHashTables data took   1.58ms
+[2026.12.06-23.26.46:887][217]LogSavePackage: Moving output files for package: /Game/Maps/beta_bunker_migrate/Bunker_beta
+[2026.12.06-23.26.46:887][217]LogSavePackage: Moving '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Saved/Bunker_beta3BF623344C025B3F268BACBAE1826CBD.tmp' to '../../../../../../Users/hdao/Documents/GitHub/SIPS/SIPS-Beta/Content/Maps/beta_bunker_migrate/Bunker_beta.umap'
+[2026.12.06-23.26.46:920][217]LogFileHelpers: InternalPromptForCheckoutAndSave took 249.787 ms (total: 3.75 sec)
+[2026.12.06-23.26.46:984][217]LogContentValidation: Enabled validators:
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-23.26.46:984][217]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-23.26.46:984][217]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.06-23.26.46:984][217]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-23.26.46:984][217]AssetCheck: /Game/Maps/beta_bunker_migrate/Bunker_beta Validating asset
+[2026.12.06-23.26.46:984][217]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-23.26.46:984][217]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-23.26.46:985][217]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-23.26.47:668][287]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.06-23.26.47:677][287]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.06-23.26.47:677][287]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.06-23.26.47:678][287]LogPlayLevel: Creating play world package: /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.06-23.26.47:722][287]LogPlayLevel: PIE: StaticDuplicateObject took: (0.045797s)
+[2026.12.06-23.26.47:722][287]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/beta_bunker_migrate/Bunker_beta.Bunker_beta to /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta (0.045852s)
+[2026.12.06-23.26.47:757][287]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
+[2026.12.06-23.26.47:758][287]LogChaosDD: Creating Chaos Debug Draw Scene for world Bunker_beta
+[2026.12.06-23.26.47:760][287]LogPlayLevel: PIE: World Init took: (0.002083s)
+[2026.12.06-23.26.47:760][287]LogAudio: Display: Creating Audio Device:                 Id: 16, Scope: Unique, Realtime: True
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.06-23.26.47:760][287]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.06-23.26.47:760][287]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.06-23.26.47:760][287]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.06-23.26.47:760][287]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.06-23.26.47:760][287]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.06-23.26.47:761][287]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.06-23.26.47:765][287]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.26.47:765][287]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.26.47:766][287]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.26.47:767][287]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.26.47:767][287]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Roland Rubix 22)'
+[2026.12.06-23.26.47:767][287]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Line (Roland Rubix 22)'
+[2026.12.06-23.26.47:772][287]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.06-23.26.47:772][287]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.06-23.26.47:772][287]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.06-23.26.47:773][287]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.06-23.26.47:777][287]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.06-23.26.47:777][287]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.06-23.26.47:777][287]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.06-23.26.47:777][287]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Roland Rubix 22)
+[2026.12.06-23.26.47:777][287]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.06-23.26.47:777][287]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.06-23.26.47:777][287]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.06-23.26.47:778][287]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=16
+[2026.12.06-23.26.47:780][287]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=16
+[2026.12.06-23.26.47:781][287]LogInit: FAudioDevice initialized with ID 16.
+[2026.12.06-23.26.47:781][287]LogAudio: Display: Audio Device (ID: 16) registered with world 'Bunker_beta'.
+[2026.12.06-23.26.47:781][287]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 16
+[2026.12.06-23.26.47:782][287]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.26.47:785][287]LogLoad: Game class is 'SIPS_Game_C'
+[2026.12.06-23.26.47:798][287]LogWorld: Bringing World /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta.Bunker_beta up for play (max tick rate 0) at 2026.12.06-18.26.47
+[2026.12.06-23.26.47:799][287]LogWorld: Bringing up level for play took: 0.014112
+[2026.12.06-23.26.47:805][287]LogOnline: OSS: Created online subsystem instance for: :Context_37
+[2026.12.06-23.26.47:805][287]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.06-23.26.47:808][287]LogBlueprintUserMessages: [SIPS_Player_C_0] 100
+[2026.12.06-23.26.47:808][287]PIE: Server logged in
+[2026.12.06-23.26.47:811][287]PIE: Play in editor total start time 0.135 seconds.
+[2026.12.06-23.26.47:858][288]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.06-23.26.47:858][288]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2026.12.06-23.26.47:858][288]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.06-23.26.49:731][507]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.06-23.26.49:731][507]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> CapturePermanently
+[2026.12.06-23.26.50:621][614]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.26.52:306][816]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.27.18:806][991]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.27.19:341][ 55]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.27.19:567][ 82]LogBlueprintUserMessages: [Bunker_beta_C_5] FAILURE: Food Synthesizer Requires Recalibration
+[2026.12.06-23.27.20:042][139]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.27.20:593][205]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.27.21:896][361]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.06-23.27.23:872][594]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.27.23:872][594]LogWorld: BeginTearingDown for /Game/Maps/beta_bunker_migrate/UEDPIE_0_Bunker_beta
+[2026.12.06-23.27.23:872][594]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.06-23.27.23:873][594]LogWorld: UWorld::CleanupWorld for Bunker_beta, bSessionEnded=true, bCleanupResources=true
+[2026.12.06-23.27.23:877][594]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.27.23:879][594]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.06-23.27.23:886][594]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.06-23.27.23:930][594]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.06-23.27.23:932][594]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 16
+[2026.12.06-23.27.23:932][594]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=16, StreamState=4
+[2026.12.06-23.27.23:937][594]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.06-23.27.23:946][594]LogUObjectHash: Compacting FUObjectHashTables data took   1.84ms
+[2026.12.06-23.27.23:997][595]LogPlayLevel: Display: Destroying online subsystem :Context_37
